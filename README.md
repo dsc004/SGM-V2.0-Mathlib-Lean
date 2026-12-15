@@ -1,15 +1,15 @@
 **[TESSERACT DEV MODEL GEN-4D PROJECT](RESEARCH.md)**  
 *The Laws of Reality*
 
-**[PHYSMATICS](README.md)** · [Cosmostellar](cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](molecular-biophysmatics/README.md) · [Super Bioware](super-bioware/README.md)
+**[PHYSMATICS](physmatics/README.md)** · [Cosmostellar](cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](molecular-biophysmatics/README.md) · [Super Bioware](super-bioware/README.md)
 
 ---
 
-PHYSMATICS | RESEARCH AND DEVELOPMENT DIVISION  
+[PHYSMATICS Research and Development Division](physmatics/README.md) · [Physmatoscopeia · Dean’s Rounds](physmatics/README.md#deans-rounds)
 
-# THE SUPER GOD MINIMA
+# The 7 Questions of the Galaxy
 
-## The Seven Gates of Infinity
+*The Super God Minima · The Seven Gates of Infinity*
 
 ### Proposed Proofs and Mathematical Resolution Pathways for All Seven Millennium Problems
 

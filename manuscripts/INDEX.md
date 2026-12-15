@@ -1,11 +1,13 @@
 **[TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md)**  
 *The Laws of Reality*
 
-**[PHYSMATICS](../README.md)** · [Cosmostellar](../cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](../molecular-biophysmatics/README.md) · [Super Bioware](../super-bioware/README.md)
+**[PHYSMATICS](../physmatics/README.md)** · [Cosmostellar](../cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](../molecular-biophysmatics/README.md) · [Super Bioware](../super-bioware/README.md)
 
 ---
 
-# The Seven Gates of Infinity
+# The 7 Questions of the Galaxy
+
+*The Super God Minima · The Seven Gates of Infinity*
 
 [Download the Python supplement](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/SGM_Seven.py) · [Run instructions](../README.md#run-the-seven-manuscript-checks)
 

@@ -2,9 +2,11 @@
 
 *The Laws of Reality*
 
-## [PHYSMATICS Research and Development Division](README.md)
+## [PHYSMATICS Research and Development Division](physmatics/README.md)
 
-[The Seven Gates of Infinity](manuscripts/INDEX.md) · [Computational supplement](SGM_Seven.py) · [Workbooks](workbooks/INDEX.md)
+[Physmatoscopeia](physmatics/README.md#physmatoscopeia) · [GEN-2](physmatics/README.md#gen-2) · [GEN-3](physmatics/README.md#gen-3) · [CUMS · GEN-4D](physmatics/README.md#gen-4d)
+
+[The 7 Questions of the Galaxy](README.md) · [Manuscripts](manuscripts/INDEX.md) · [Computational supplement](SGM_Seven.py) · [Workbooks](workbooks/INDEX.md)
 
 ## [Cosmostellar Research and Development Division](cosmostellar/README.md)
 

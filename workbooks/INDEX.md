@@ -1,13 +1,15 @@
 **[TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md)**  
 *The Laws of Reality*
 
-**[PHYSMATICS](../README.md)** · [Cosmostellar](../cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](../molecular-biophysmatics/README.md) · [Super Bioware](../super-bioware/README.md)
+**[PHYSMATICS](../physmatics/README.md)** · [Cosmostellar](../cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](../molecular-biophysmatics/README.md) · [Super Bioware](../super-bioware/README.md)
 
 ---
 
 # SGM V2.0 workbooks and source data
 
 The four workbooks contain 22 sheets and 15,231 formula cells. These counts describe the files. They do not establish numerical accuracy or mathematical proofs.
+
+[Follow the three parts of Physmatoscopeia](../physmatics/README.md#physmatoscopeia)
 
 ## Downloads
 
