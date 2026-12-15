@@ -8,7 +8,7 @@
       "affiliation": "PHYSMATICS | Research and Development Division | TESSERACT DEV MODEL GEN-4D PROJECT | The Laws of Reality, Surat, Gujarat, India"
     }
   ],
-  "description": "Research software release candidate for DAVS-MPS, PHYSMATOSCOPEIA-4D, CUMS GEN-4D and the PHYSMATICS Research Synthesis Engine (PRSE). Supports numerical diagnostics, computational reproducibility, scoped formal checks and independent evaluation of proposed mathematical research pathways. The Poincaré investigation is an alternative approach to an established theorem. Passing finite controls does not establish complete proofs or peer-reviewed validation. The GitHub review repository is private and its file transfer is incomplete.",
+  "description": "Research software release candidate for DAVS-MPS, PHYSMATOSCOPEIA-4D, CUMS GEN-4D and the PHYSMATICS Research Synthesis Engine (PRSE). Supports numerical diagnostics, computational reproducibility, scoped formal checks and independent evaluation of proposed mathematical research pathways. The Poincaré investigation is an alternative approach to an established theorem. Passing finite controls does not establish complete proofs or peer-reviewed validation. The public GitHub review repository contains the Lean project and supporting documentation. The separate software bundle also includes Python source, manuscripts and workbooks.",
   "keywords": [
     "PHYSMATICS",
     "SGM",
