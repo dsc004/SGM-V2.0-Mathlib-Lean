@@ -1,12 +1,10 @@
-[PHYSMATICS](../README.md) › [Research divisions](../RESEARCH.md) › Mathematical foundations
-
 # The Seven Gates of Infinity
 
 [Download the Python supplement](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/SGM_Seven.py) · [Run instructions](../README.md#run-the-seven-manuscript-checks)
 
 ## Individual Zenodo records
 
-Open a record to see its deposited files and version details. Links follow the [DOI register](../REFERENCES.md). The GitHub review copies below have been checked against the SGM bundle only.
+Open a record to see its deposited files and version details. Links follow the [Division directory](../RESEARCH.md) · [DOI register](../REFERENCES.md). The GitHub review copies below have been checked against the SGM bundle only.
 
 - [Birch and Swinnerton-Dyer](https://zenodo.org/records/25091504)
 - [Navier–Stokes](https://zenodo.org/records/25092493)
@@ -22,11 +20,6 @@ Open a record to see its deposited files and version details. Links follow the [
 - [Riemann research · The Tesseract DEV-Model Project](https://zenodo.org/records/24648772)
 
 The illustrated Turning Faces manuscript discusses the Hodge conjecture. The project manuscript includes a Riemann Hypothesis investigation under Derivative Part 02.1. The project DOI covers the broader work. These subject links do not establish that the deposited files match the SGM review editions below. The standalone DEV paper is a separate work.
-
-## [Cosmostellar Research and Development Division](../cosmostellar/README.md)
-
-- [The Womb of Singularity](../cosmostellar/README.md#the-womb-of-singularity)
-- [The Pulse of the Horizon](../cosmostellar/README.md#the-pulse-of-the-horizon)
 
 ## SGM review manuscripts
 
@@ -53,7 +46,7 @@ Select a title to download the Word document from the [SGM V2.0](https://doi.org
 7. [**Poincaré Conjecture**](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/manuscripts/Poincare%20-%20DAVS-MPS%20Route%20-%20TESSERACT%20MODEL%20GEN-4D%20-%20v1.5.docx)  
    DOCX · v1.5 · 138 KB
 
-[DOI register](../REFERENCES.md) · [Project overview](../README.md)
+[DOI register](../REFERENCES.md) · [PHYSMATICS · SGM](../README.md)
 
 ## Questions for independent review
 

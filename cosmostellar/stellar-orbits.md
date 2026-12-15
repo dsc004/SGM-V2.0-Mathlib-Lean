@@ -1,6 +1,6 @@
 # A Family History in Orbits
 
-*S2 and the stars around Sagittarius A\* · PHYSMATICS research note*
+*S2 and the stars around Sagittarius A\* · Cosmostellar research note*
 
 Each star near Sagittarius A* carries a record of the gravity it has experienced. Read together, their orbits tell a family history. S2 returns to its closest approach along a slightly different direction each time. That slow shift, called precession, helps trace the gravitational field at the Galactic Centre.
 

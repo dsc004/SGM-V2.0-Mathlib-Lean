@@ -1,8 +1,5 @@
-[PHYSMATICS](../README.md) › [Research divisions](../RESEARCH.md) › Cosmostellar
-
 # Cosmostellar Research and Development Division
 
-**PHYSMATICS · The Tesseract-DEV Model of Reality**  
 Dr. Dhaval S. Chaudhari
 
 ## The Womb of Singularity
@@ -24,7 +21,7 @@ Can a conserved exchange between two counterparts determine a black hole’s tem
 
 ## Research notes
 
-The following introductions describe ongoing PHYSMATICS investigations. The linked observational papers are independent sources.
+The following introductions describe ongoing Cosmostellar investigations. The linked observational papers are independent sources.
 
 ### [The Sun’s Differential Count](neutrino-flux.md)
 
@@ -46,4 +43,4 @@ Each star near Sagittarius A* carries a record of the gravity it has experienced
 
 ---
 
-[Project overview](../README.md) · [Manuscripts](../manuscripts/INDEX.md) · [DOI register](../REFERENCES.md)
+[Division directory](../RESEARCH.md) · [PHYSMATICS · SGM](../README.md) · [Manuscripts](../manuscripts/INDEX.md) · [DOI register](../REFERENCES.md)

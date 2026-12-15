@@ -1,5 +1,3 @@
-[PHYSMATICS](../README.md) › [Research divisions](../RESEARCH.md) › Super Bioware
-
 # Super Bioware Technological Research Division
 
 *Reading the living signal*
@@ -28,4 +26,4 @@ When movement becomes difficult, which signals still convey a person’s intende
 
 ---
 
-[Research divisions](../RESEARCH.md) · [Related work on multimodal measurements](../molecular-biophysmatics/MED.md)
+[Division directory](../RESEARCH.md) · [Related work on multimodal measurements](../molecular-biophysmatics/MED.md)

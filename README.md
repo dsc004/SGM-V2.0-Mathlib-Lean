@@ -1,6 +1,5 @@
 PHYSMATICS | RESEARCH AND DEVELOPMENT DIVISION  
 TESSERACT DEV MODEL GEN-4D PROJECT | THE LAWS OF REALITY  
-[Research programme and divisions](RESEARCH.md)
 
 # THE SUPER GOD MINIMA
 
@@ -44,12 +43,6 @@ The author reports publishing the [SGM V2.0 software and supplements](https://ze
 
 [Zenodo metadata handoff for the existing draft](deposit/ZENODO_HANDOFF.md) | [Prepared related identifiers and software metadata](deposit/zenodo-metadata.json)
 
-## [PHYSMATICS research divisions](RESEARCH.md)
-
-- [Cosmostellar Research and Development](cosmostellar/README.md)
-- [Molecular Biophysmatics & Nanotechnology](molecular-biophysmatics/README.md)
-- [Super Bioware Technological Research](super-bioware/README.md)
-
 ## Run the seven manuscript checks
 
 Use Python 3.10 or newer. The default check needs only [SGM_Seven.py](SGM_Seven.py) and the Python standard library. Run from the repository root.
@@ -86,3 +79,7 @@ National Defence Technologies Python modules are excluded for author confidentia
 This public repository contains an independent Mathlib review project. The four files in `formal/` match the saved SGM V2.0 review archive byte for byte. The seven SGM review manuscripts are in [manuscripts](manuscripts/INDEX.md). The [single-file Python supplement](SGM_Seven.py) runs the checks for all seven manuscripts. The workbook companion is available under `workbooks/` and `source_data/`. No public license has been granted.
 The original `v2.0.0-rc.1` release predates this manuscript upload. Use the links above for the DOCX files.
 Lean version 4.19.0; Mathlib revision c44e0c8ee63ca166450922a373c7409c5d26b00b.
+
+---
+
+[Cross-references to other divisions](RESEARCH.md)

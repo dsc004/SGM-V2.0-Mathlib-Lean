@@ -1,6 +1,6 @@
 # The Sun’s Differential Count
 
-*Solar neutrino flux and flavour conversion · PHYSMATICS research note*
+*Solar neutrino flux and flavour conversion · Cosmostellar research note*
 
 A low electron-neutrino count raises a familiar question. Has the total fallen, or have the proportions changed? The distinction matters when a detector counts only one of the three active neutrino flavours.
 

@@ -1,8 +1,5 @@
-[PHYSMATICS](../README.md) › [Research divisions](../RESEARCH.md) › Molecular Biophysmatics & Nanotechnology
-
 # Molecular Biophysmatics & Nanotechnology Research Division
 
-**PHYSMATICS · TESSERACT DEV MODEL GEN-4D**  
 Dr. Dhaval S. Chaudhari
 
 How does the arrangement of atoms shape what a physician sees on a scan? This division explores how molecular structure, bonding and particle size influence the behaviour of materials in biological settings.
@@ -27,4 +24,4 @@ Could small changes across several clinical measurements reveal a pattern before
 
 ---
 
-[Project overview](../README.md) · [Cosmostellar Research and Development Division](../cosmostellar/README.md)
+[Division directory](../RESEARCH.md) · [PHYSMATICS · SGM](../README.md) · [Cosmostellar Research and Development Division](../cosmostellar/README.md)

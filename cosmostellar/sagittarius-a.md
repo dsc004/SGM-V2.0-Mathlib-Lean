@@ -1,6 +1,6 @@
 # A Shadow at the Heart
 
-*Sagittarius A\* and the limits of a diameter · PHYSMATICS research note*
+*Sagittarius A\* and the limits of a diameter · Cosmostellar research note*
 
 At the heart of the Milky Way, a bright ring outlines a dark centre. Which boundary are we measuring? The Event Horizon Telescope image contains clues to the size of the shadow, but the bright ring and the event horizon have different physical meanings.
 
