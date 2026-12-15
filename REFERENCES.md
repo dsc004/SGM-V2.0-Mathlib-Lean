@@ -16,6 +16,8 @@ The following entries connect the seven research tracks to the author's earlier 
 
 ## Project and software references
 
+- Dimensionless Dual Energy Variables (DEV): A Relational Phase-Cancellation Framework for Non-Empty Vacuum Equilibria and Information Conservation. [10.5281/zenodo.24546343](https://doi.org/10.5281/zenodo.24546343), version v1; concept DOI [10.5281/zenodo.24546342](https://doi.org/10.5281/zenodo.24546342). Published 26 November 2026, resource type Data paper, open access, as displayed in the author's Zenodo screenshots supplied 16 December 2026. Riemann Hypothesis is listed as a keyword; this is the DEV foundational paper, not a confirmed standalone RH manuscript deposit. The distinct RH manuscript DOI remains unresolved. Public resolver metadata was not independently retrieved for this entry.
+
 - TESSERACT DEV-MODEL PROJECT: [10.5281/zenodo.24648772](https://doi.org/10.5281/zenodo.24648772), parent research programme.
 - DAVS Master Handbook: [10.5281/zenodo.24935184](https://doi.org/10.5281/zenodo.24935184), foundational reference.
 - SGM V2.0: 10.5281/zenodo.25244941, author-reported reserved draft identifier; publication and exact version assignment unverified. Not a published reference.
