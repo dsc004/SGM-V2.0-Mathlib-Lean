@@ -1,5 +1,7 @@
 # The Seven Gates of Infinity
 
+[Download the Python supplement](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/SGM_Seven.py) · [Run instructions](../README.md#run-the-seven-manuscript-checks)
+
 ## Original manuscripts
 
 Select a title to download the Word document from the [SGM V2.0](https://doi.org/10.5281/zenodo.25244941) collection.
@@ -29,7 +31,7 @@ Select a title to download the Word document from the [SGM V2.0](https://doi.org
 
 ## Questions for independent review
 
-The 24 scoped formal statements do not constitute complete proofs. The Python software, test suite and workbook companion are separate from this manuscript collection.
+The 24 scoped formal statements do not constitute complete proofs. The supplement runs the original Python tests. The workbook companion remains separate.
 
 ### Riemann Hypothesis
 

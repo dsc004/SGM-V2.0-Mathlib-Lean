@@ -8,4 +8,4 @@ PRSE assembles documentation and computational evidence; it does not autonomousl
 
 Software DOI 10.5281/zenodo.25244941 is author-reported as reserved in an unpublished Zenodo draft. Parent project DOI: 10.5281/zenodo.24648772. The identifiers are distinct.
 
-Full declaration, prse.py and the generated dossier are in the updated local review archive; transfer remains pending until those files are present.
+[SGM_Seven.py](SGM_Seven.py) includes the original PRSE engine and generates the dossier after checking all seven manuscript hashes. See the [run instructions](README.md#run-the-seven-manuscript-checks).
