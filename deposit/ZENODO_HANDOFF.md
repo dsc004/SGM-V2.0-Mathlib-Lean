@@ -2,11 +2,12 @@
 
 **Target reserved DOI: 10.5281/zenodo.25244941.** The author reports uploading SGM V2.0 to this draft on 16 December 2026. Publication, uploaded bytes and draft metadata have not been independently checked. Do not create a new deposit or replace existing files.
 
-- Repository URL: https://github.com/dsc004/SGM-V2.0-Mathlib-Review (private, transfer incomplete; not a public source release).
+- Repository URL: https://github.com/dsc004/SGM-V2.0-Mathlib-Review (public review subset with Lean sources and documentation).
 - Resource type: Software.
 - Intended version: 2.0.0rc1 (confirm against actual uploaded archive).
 - [Prepared metadata JSON](zenodo-metadata.json): legacy deposit-style fields for the existing record, not an executable deposit request. Preserve existing DOI, rights, access settings, files and other metadata; merge and deduplicate related identifiers only after reading the authenticated draft. No license selected by this handoff.
-- Do not enable automatic GitHub release archiving until DOI continuity has been reconciled.
+- The author confirmed that Zenodo lists the repository as enabled. Hold GitHub releases until the existing deposit and DOI are reconciled. Enabling the integration does not verify the draft.
+- Compare the uploaded file with the saved staging copy before publication. The expected file is `SGM_V2.0_Zenodo_Software_and_Supplements.zip` (12,641,552 bytes), MD5 `a0f7276c67855ff392ff742dddaffb73`, SHA-256 `3fd2f3c2e90744c6615822d8c8a7b5fca97d25df5b22ebaee39c813df40cf7f6`.
 
 ## Related identifiers
 
