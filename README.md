@@ -33,7 +33,9 @@ The first-person preface traces the evolution of PHYSMATICS from planetary orbit
 
 ## Citation and research provenance
 
-Parent project DOI: [10.5281/zenodo.24648772](https://doi.org/10.5281/zenodo.24648772). Software DOI: 10.5281/zenodo.25244941 (author reports SGM V2.0 uploaded to existing reserved draft on 16 December 2026; publication and uploaded file identity not independently verified).
+Parent project DOI: [10.5281/zenodo.24648772](https://doi.org/10.5281/zenodo.24648772). Software DOI: [10.5281/zenodo.25244941](https://doi.org/10.5281/zenodo.25244941).
+
+The author reports publishing the [SGM V2.0 software and supplements](https://zenodo.org/records/25244941) on 16 December 2026. The MD5 checksum shown at upload matched the prepared ZIP. Independent verification of public DOI resolution is pending.
 
 [Seven problem manuscripts and DOI register](REFERENCES.md) | [Exact manuscript transfer register](manuscripts/INDEX.md) | [PRSE and original handwritten/AI-assisted research declaration](PRSE.md)
 
