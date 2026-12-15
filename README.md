@@ -37,6 +37,8 @@ Parent project DOI: [10.5281/zenodo.24648772](https://doi.org/10.5281/zenodo.246
 
 [Seven problem manuscripts and DOI register](REFERENCES.md) | [Exact manuscript transfer register](manuscripts/INDEX.md) | [PRSE and original handwritten/AI-assisted research declaration](PRSE.md)
 
+[Workbook and source-data transfer register](workbooks/INDEX.md) (four original workbooks and one CSV staged locally; file transfer pending).
+
 ## Scope and present status
 
 Proposed DAVS-MPS routes: Riemann Hypothesis, Birch and Swinnerton-Dyer, Yang–Mills, Navier–Stokes, P vs NP, Hodge, and an alternative investigation of the established Poincaré theorem.
