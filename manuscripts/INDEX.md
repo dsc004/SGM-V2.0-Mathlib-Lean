@@ -2,7 +2,26 @@
 
 [Download the Python supplement](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/SGM_Seven.py) · [Run instructions](../README.md#run-the-seven-manuscript-checks)
 
-## Original manuscripts
+## Individual Zenodo records
+
+Open a record to see its deposited files and version details. Links follow the [DOI register](../REFERENCES.md). The GitHub review copies below have been checked against the SGM bundle only.
+
+- [Birch and Swinnerton-Dyer](https://zenodo.org/records/25091504)
+- [Navier–Stokes](https://zenodo.org/records/25092493)
+- [Yang–Mills](https://zenodo.org/records/25093049)
+- [P versus NP](https://zenodo.org/records/25093567)
+- [Poincaré Conjecture](https://zenodo.org/records/25094201)
+
+## Related Zenodo records
+
+- [Dimensionless Dual Energy Variables (DEV)](https://zenodo.org/records/24546343)
+- [DAVS Master Handbook](https://zenodo.org/records/24935184)
+- [The Womb of Singularity](https://zenodo.org/records/25154288)
+- [The Turning Faces](https://zenodo.org/records/25167791)
+
+The Turning Faces is related to Hodge. Its file match is unverified. The DEV paper is a separate work. The standalone Riemann Hypothesis record has yet to be identified.
+
+## SGM review manuscripts
 
 Select a title to download the Word document from the [SGM V2.0](https://doi.org/10.5281/zenodo.25244941) collection.
 

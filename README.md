@@ -37,7 +37,7 @@ Parent project DOI: [10.5281/zenodo.24648772](https://doi.org/10.5281/zenodo.246
 
 The author reports publishing the [SGM V2.0 software and supplements](https://zenodo.org/records/25244941) on 16 December 2026. The MD5 checksum shown at upload matched the prepared ZIP. Independent verification of public DOI resolution is pending.
 
-[Seven problem manuscripts and DOI register](REFERENCES.md) | [Download the seven original manuscripts (DOCX)](manuscripts/INDEX.md) | [PRSE and original handwritten/AI-assisted research declaration](PRSE.md)
+[Individual Zenodo records](manuscripts/INDEX.md#individual-zenodo-records) | [Seven SGM review manuscripts (DOCX)](manuscripts/INDEX.md#sgm-review-manuscripts) | [DOI register](REFERENCES.md) | [PRSE and original handwritten/AI-assisted research declaration](PRSE.md)
 
 [Download the four Excel workbooks and the 14,400-row CSV](workbooks/INDEX.md)
 
@@ -51,7 +51,7 @@ Use Python 3.10 or newer. The default check needs only [SGM_Seven.py](SGM_Seven.
 python -I SGM_Seven.py
 ```
 
-With the [original manuscripts](manuscripts/INDEX.md) in place, verify their SHA-256 hashes and regenerate the PRSE dossier and JSON. Use an empty output folder. The historical dossier uses relative manuscript links and describes the original staging environment.
+With the [SGM review manuscripts](manuscripts/INDEX.md) in place, verify their SHA-256 hashes and regenerate the PRSE dossier and JSON. Use an empty output folder. The historical dossier uses relative manuscript links and describes the original staging environment.
 
 ```sh
 python -I SGM_Seven.py --manuscripts manuscripts --out results
@@ -76,6 +76,6 @@ Supplement SHA-256
 Proposed DAVS-MPS routes: Riemann Hypothesis, Birch and Swinnerton-Dyer, Yang–Mills, Navier–Stokes, P vs NP, Hodge, and an alternative investigation of the established Poincaré theorem.
 The Lean files contain scoped mathematical lemmas, not complete proofs of the seven problems. Remaining unrestricted proof obligations are open.
 National Defence Technologies Python modules are excluded for author confidentiality. No specific Ministry order or legal classification is asserted.
-This public repository contains an independent Mathlib review project. The four files in `formal/` match the saved SGM V2.0 review archive byte for byte. The seven original manuscripts are in [manuscripts](manuscripts/INDEX.md). The [single-file Python supplement](SGM_Seven.py) runs the checks for all seven manuscripts. The workbook companion is available under `workbooks/` and `source_data/`. No public license has been granted.
+This public repository contains an independent Mathlib review project. The four files in `formal/` match the saved SGM V2.0 review archive byte for byte. The seven SGM review manuscripts are in [manuscripts](manuscripts/INDEX.md). The [single-file Python supplement](SGM_Seven.py) runs the checks for all seven manuscripts. The workbook companion is available under `workbooks/` and `source_data/`. No public license has been granted.
 The original `v2.0.0-rc.1` release predates this manuscript upload. Use the links above for the DOCX files.
 Lean version 4.19.0; Mathlib revision c44e0c8ee63ca166450922a373c7409c5d26b00b.
