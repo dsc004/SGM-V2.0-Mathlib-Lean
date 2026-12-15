@@ -20,6 +20,28 @@ Can a conserved exchange between two counterparts determine a black hole’s tem
 
 [Read the original on Zenodo](https://zenodo.org/records/25168134) · [DOI 10.5281/zenodo.25168134](https://doi.org/10.5281/zenodo.25168134)
 
+## Research notes
+
+The following introductions describe ongoing PHYSMATICS investigations. The linked observational papers are independent sources.
+
+### [The Sun in Three Flavours](neutrino-flux.md)
+
+*Solar neutrino flux and flavour conversion*
+
+What reaches Earth when a solar electron neutrino changes flavour? The study separates the total active flux from its electron component and asks whether one calibration can describe three solar sources.
+
+### [The Shape of a Shadow](sagittarius-a.md)
+
+*Sagittarius A\* and the limits of a diameter*
+
+A bright ring surrounds a dark centre. Which radius belongs in a calculation of Hawking temperature? This study follows the assumptions between the observed image and the horizon.
+
+### [A Family in Orbit](stellar-orbits.md)
+
+*S2 and the stars around Sagittarius A\**
+
+The stars near the Galactic Centre trace the gravity of a mass we cannot see directly. S2 offers a starting point for comparing the mass inferred from stellar motion with the scale of the black hole’s shadow.
+
 ---
 
 [Project overview](../README.md) · [Manuscripts](../manuscripts/INDEX.md) · [DOI register](../REFERENCES.md)
