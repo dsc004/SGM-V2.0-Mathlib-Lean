@@ -1,0 +1,28 @@
+# SGM V2.0 | Existing Zenodo draft metadata handoff
+
+**Target reserved DOI: 10.5281/zenodo.25244941.** The author reports uploading SGM V2.0 to this draft on 16 December 2026. Publication, uploaded bytes and draft metadata have not been independently checked. Do not create a new deposit or replace existing files.
+
+- Repository URL: https://github.com/dsc004/SGM-V2.0-Mathlib-Review (private, transfer incomplete; not a public source release).
+- Resource type: Software.
+- Intended version: 2.0.0rc1 (confirm against actual uploaded archive).
+- [Prepared metadata JSON](zenodo-metadata.json): legacy deposit-style fields for the existing record, not an executable deposit request. Preserve existing DOI, rights, access settings, files and other metadata; merge and deduplicate related identifiers only after reading the authenticated draft. No license selected by this handoff.
+- Do not enable automatic GitHub release archiving until DOI continuity has been reconciled.
+
+## Related identifiers
+
+| DOI | Relation | Work |
+|---|---|---|
+| [10.5281/zenodo.24648772](https://doi.org/10.5281/zenodo.24648772) | Is part of | Tesseract DEV-MODEL PROJECT |
+| [10.5281/zenodo.24546343](https://doi.org/10.5281/zenodo.24546343) | References | Dimensionless Dual Energy Variables (DEV), version v1; Data paper |
+| [10.5281/zenodo.24935184](https://doi.org/10.5281/zenodo.24935184) | References | DAVS Master Handbook |
+| [10.5281/zenodo.25154288](https://doi.org/10.5281/zenodo.25154288) | References | The Womb of Singularity |
+| [10.5281/zenodo.25091504](https://doi.org/10.5281/zenodo.25091504) | References | BSD Conjecture |
+| [10.5281/zenodo.25092493](https://doi.org/10.5281/zenodo.25092493) | References | Navier-Stokes |
+| [10.5281/zenodo.25093049](https://doi.org/10.5281/zenodo.25093049) | References | Yang-Mills |
+| [10.5281/zenodo.25093567](https://doi.org/10.5281/zenodo.25093567) | References | P vs NP |
+| [10.5281/zenodo.25094201](https://doi.org/10.5281/zenodo.25094201) | References | Poincaré Conjecture |
+| [10.5281/zenodo.25167791](https://doi.org/10.5281/zenodo.25167791) | References | The Turning Faces (Hodge-related work; exact Hodge manuscript match pending) |
+
+Use the exact version DOI rather than also inserting its concept DOI. DEV v1 (24546343) is identified by the author's screenshots, not by independent resolver retrieval. RH's standalone manuscript DOI remains unresolved. The Hodge-related work is not yet established as the exact Hodge manuscript. Other entries follow the archived DOI register; no fresh resolver validation is implied.
+
+The GitHub connector cannot edit an authenticated Zenodo record. This handoff prepares metadata without publishing anything, creating a DOI or enabling archiving. See [REFERENCES.md](../REFERENCES.md) and [Zenodo deposit API documentation](https://developers.zenodo.org/).

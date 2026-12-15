@@ -1,0 +1,73 @@
+{
+  "title": "The Super God minima | The Seven Gates of Infinity",
+  "upload_type": "software",
+  "version": "2.0.0rc1",
+  "creators": [
+    {
+      "name": "Chaudhari, Dhaval S.",
+      "affiliation": "PHYSMATICS | Research and Development Division | TESSERACT DEV MODEL GEN-4D PROJECT | The Laws of Reality, Surat, Gujarat, India"
+    }
+  ],
+  "description": "Research software release candidate for DAVS-MPS, PHYSMATOSCOPEIA-4D, CUMS GEN-4D and the PHYSMATICS Research Synthesis Engine (PRSE). Supports numerical diagnostics, computational reproducibility, scoped formal checks and independent evaluation of proposed mathematical research pathways. The Poincaré investigation is an alternative approach to an established theorem. Passing finite controls does not establish complete proofs or peer-reviewed validation. The GitHub review repository is private and its file transfer is incomplete.",
+  "keywords": [
+    "PHYSMATICS",
+    "SGM",
+    "DAVS-MPS",
+    "PHYSMATOSCOPEIA-4D",
+    "CUMS GEN-4D",
+    "PRSE",
+    "Mathematical reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24648772",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24546343",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24935184",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25154288",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25091504",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25092493",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25093049",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25093567",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25094201",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25167791",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
