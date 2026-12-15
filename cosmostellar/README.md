@@ -24,23 +24,23 @@ Can a conserved exchange between two counterparts determine a black hole’s tem
 
 The following introductions describe ongoing PHYSMATICS investigations. The linked observational papers are independent sources.
 
-### [The Sun in Three Flavours](neutrino-flux.md)
+### [The Sun’s Differential Count](neutrino-flux.md)
 
 *Solar neutrino flux and flavour conversion*
 
-What reaches Earth when a solar electron neutrino changes flavour? The study separates the total active flux from its electron component and asks whether one calibration can describe three solar sources.
+A low electron-neutrino count raises a familiar question. Has the total fallen, or have the proportions changed? The study separates the total active flux from its electron component and asks whether one calibration can describe three solar sources.
 
-### [The Shape of a Shadow](sagittarius-a.md)
+### [A Shadow at the Heart](sagittarius-a.md)
 
 *Sagittarius A\* and the limits of a diameter*
 
-A bright ring surrounds a dark centre. Which radius belongs in a calculation of Hawking temperature? This study follows the assumptions between the observed image and the horizon.
+At the heart of the Milky Way, a bright ring outlines a dark centre. Which boundary are we measuring? The answer matters when estimating Hawking temperature.
 
-### [A Family in Orbit](stellar-orbits.md)
+### [A Family History in Orbits](stellar-orbits.md)
 
 *S2 and the stars around Sagittarius A\**
 
-The stars near the Galactic Centre trace the gravity of a mass we cannot see directly. S2 offers a starting point for comparing the mass inferred from stellar motion with the scale of the black hole’s shadow.
+Each star near Sagittarius A* carries a record of the gravity it has experienced. Read together, their orbits tell a family history. S2 offers a starting point for comparing the mass inferred from stellar motion with the scale of the black hole’s shadow.
 
 ---
 

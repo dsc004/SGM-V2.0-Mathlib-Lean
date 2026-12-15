@@ -1,8 +1,8 @@
-# The Shape of a Shadow
+# A Shadow at the Heart
 
 *Sagittarius A\* and the limits of a diameter · PHYSMATICS research note*
 
-What can a circle of light tell us about the temperature of a black hole? The Event Horizon Telescope measures a pattern of radio emission on the sky. The bright ring, the shadow and the event horizon each have a different physical meaning.
+At the heart of the Milky Way, a bright ring outlines a dark centre. Which boundary are we measuring? The Event Horizon Telescope image contains clues to the size of the shadow, but the bright ring and the event horizon have different physical meanings.
 
 ## From angle to temperature
 
@@ -12,4 +12,4 @@ For a Schwarzschild comparison, start with an independently estimated mass $M$. 
 
 **Observational reference** · [Event Horizon Telescope Collaboration, First Sagittarius A* Results I](https://doi.org/10.3847/2041-8213/ac6674)
 
-[Next · A Family in Orbit](stellar-orbits.md) · [Division index](README.md)
+[Next · A Family History in Orbits](stellar-orbits.md) · [Division index](README.md)

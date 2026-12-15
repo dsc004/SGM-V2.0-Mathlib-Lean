@@ -1,8 +1,8 @@
-# The Sun in Three Flavours
+# The Sun’s Differential Count
 
 *Solar neutrino flux and flavour conversion · PHYSMATICS research note*
 
-A detector sensitive to electron neutrinos can register a smaller flux even when the total active flux stays the same. How much of the apparent deficit reflects a change of flavour?
+A low electron-neutrino count raises a familiar question. Has the total fallen, or have the proportions changed? The distinction matters when a detector counts only one of the three active neutrino flavours.
 
 ## One calibration, three sources
 
