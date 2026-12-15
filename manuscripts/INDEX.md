@@ -7,7 +7,8 @@
 
 # The 7 Questions of the Galaxy
 
-*The Super God Minima · The Seven Gates of Infinity*
+**The Super God Minima — The Guardian of the 7 Gates**  
+*The Seven Gates of Infinity*
 
 [Download the Python supplement](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/SGM_Seven.py) · [Run instructions](../README.md#run-the-seven-manuscript-checks)
 

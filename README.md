@@ -9,7 +9,8 @@
 
 # The 7 Questions of the Galaxy
 
-*The Super God Minima · The Seven Gates of Infinity*
+**The Super God Minima — The Guardian of the 7 Gates**  
+*The Seven Gates of Infinity*
 
 ### Proposed Proofs and Mathematical Resolution Pathways for All Seven Millennium Problems
 

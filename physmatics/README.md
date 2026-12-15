@@ -59,7 +59,7 @@ This teaching example adds the perpendicular directions and shared length refere
 ## Research and teaching materials
 
 - [Physmatoscopeia · Download the 11-sheet workbook](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/workbooks/SGM_Physmatoscopeia.xlsx)
-- [The 7 Questions of the Galaxy](../README.md) · The Super God Minima
+- [The 7 Questions of the Galaxy](../README.md) · The Super God Minima — *The Guardian of the 7 Gates*
 - [Seven review manuscripts](../manuscripts/INDEX.md) · [Python supplement](../SGM_Seven.py)
 - [Related application · The Pulse of the Horizon](../cosmostellar/README.md#the-pulse-of-the-horizon)
 
