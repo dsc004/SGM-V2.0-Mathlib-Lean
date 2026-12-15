@@ -43,6 +43,11 @@ The author reports publishing the [SGM V2.0 software and supplements](https://ze
 
 [Zenodo metadata handoff for the existing draft](deposit/ZENODO_HANDOFF.md) | [Prepared related identifiers and software metadata](deposit/zenodo-metadata.json)
 
+## [Cosmostellar Research and Development Division](cosmostellar/README.md)
+
+- [The Womb of Singularity](cosmostellar/README.md#the-womb-of-singularity)
+- [The Pulse of the Horizon](cosmostellar/README.md#the-pulse-of-the-horizon)
+
 ## Run the seven manuscript checks
 
 Use Python 3.10 or newer. The default check needs only [SGM_Seven.py](SGM_Seven.py) and the Python standard library. Run from the repository root.

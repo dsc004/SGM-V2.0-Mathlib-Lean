@@ -16,11 +16,15 @@ Open a record to see its deposited files and version details. Links follow the [
 
 - [Dimensionless Dual Energy Variables (DEV)](https://zenodo.org/records/24546343)
 - [DAVS Master Handbook](https://zenodo.org/records/24935184)
-- [The Womb of Singularity](https://zenodo.org/records/25154288)
 - [Hodge framework · The Turning Faces (Rotating Cyclical Fg)](https://zenodo.org/records/25167791)
 - [Riemann research · The Tesseract DEV-Model Project](https://zenodo.org/records/24648772)
 
 The illustrated Turning Faces manuscript discusses the Hodge conjecture. The project manuscript includes a Riemann Hypothesis investigation under Derivative Part 02.1. The project DOI covers the broader work. These subject links do not establish that the deposited files match the SGM review editions below. The standalone DEV paper is a separate work.
+
+## [Cosmostellar Research and Development Division](../cosmostellar/README.md)
+
+- [The Womb of Singularity](../cosmostellar/README.md#the-womb-of-singularity)
+- [The Pulse of the Horizon](../cosmostellar/README.md#the-pulse-of-the-horizon)
 
 ## SGM review manuscripts
 

@@ -20,10 +20,14 @@ The following entries connect the seven research tracks to the author's earlier 
 
 - TESSERACT DEV-MODEL PROJECT: [10.5281/zenodo.24648772](https://doi.org/10.5281/zenodo.24648772), parent research programme.
 - DAVS Master Handbook: [10.5281/zenodo.24935184](https://doi.org/10.5281/zenodo.24935184), foundational reference.
-- The Womb of Singularity: [10.5281/zenodo.25154288](https://doi.org/10.5281/zenodo.25154288), related research preprint in the archived DOI register.
 - SGM V2.0: 10.5281/zenodo.25244941, author reports uploading software to the existing reserved draft on 16 December 2026. Publication and exact uploaded file identity remain unverified. Not yet treated as a published reference.
 
 [Prepared Zenodo metadata handoff](deposit/ZENODO_HANDOFF.md).
+
+## [Cosmostellar Research and Development Division](cosmostellar/README.md)
+
+- [The Womb of Singularity](cosmostellar/README.md#the-womb-of-singularity) · [10.5281/zenodo.25154288](https://doi.org/10.5281/zenodo.25154288)
+- [The Pulse of the Horizon](cosmostellar/README.md#the-pulse-of-the-horizon) · [10.5281/zenodo.25168134](https://doi.org/10.5281/zenodo.25168134)
 
 ## External benchmark
 
