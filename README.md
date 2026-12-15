@@ -37,7 +37,7 @@ Parent project DOI: [10.5281/zenodo.24648772](https://doi.org/10.5281/zenodo.246
 
 The author reports publishing the [SGM V2.0 software and supplements](https://zenodo.org/records/25244941) on 16 December 2026. The MD5 checksum shown at upload matched the prepared ZIP. Independent verification of public DOI resolution is pending.
 
-[Seven problem manuscripts and DOI register](REFERENCES.md) | [Exact manuscript transfer register](manuscripts/INDEX.md) | [PRSE and original handwritten/AI-assisted research declaration](PRSE.md)
+[Seven problem manuscripts and DOI register](REFERENCES.md) | [Download the seven original manuscripts (DOCX)](manuscripts/INDEX.md) | [PRSE and original handwritten/AI-assisted research declaration](PRSE.md)
 
 [Workbook and source-data transfer register](workbooks/INDEX.md) (four original workbooks and one CSV staged locally; file transfer pending).
 
@@ -48,6 +48,6 @@ The author reports publishing the [SGM V2.0 software and supplements](https://ze
 Proposed DAVS-MPS routes: Riemann Hypothesis, Birch and Swinnerton-Dyer, Yang–Mills, Navier–Stokes, P vs NP, Hodge, and an alternative investigation of the established Poincaré theorem.
 The Lean files contain scoped mathematical lemmas, not complete proofs of the seven problems. Remaining unrestricted proof obligations are open.
 National Defence Technologies Python modules are excluded for author confidentiality. No specific Ministry order or legal classification is asserted.
-This public repository contains an independent Mathlib review project. The four files in `formal/` match the saved SGM V2.0 review archive byte for byte. The Python software, manuscripts and workbook companion are packaged separately. No public license has been granted.
-The complete local review archive and original manuscripts must be transferred separately if not present here.
+This public repository contains an independent Mathlib review project. The four files in `formal/` match the saved SGM V2.0 review archive byte for byte. The seven original manuscripts are in [manuscripts](manuscripts/INDEX.md). The Python software and workbook companion are packaged separately. No public license has been granted.
+The original `v2.0.0-rc.1` release predates this manuscript upload. Use the links above for the DOCX files.
 Lean version 4.19.0; Mathlib revision c44e0c8ee63ca166450922a373c7409c5d26b00b.
