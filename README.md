@@ -46,6 +46,6 @@ Parent project DOI: [10.5281/zenodo.24648772](https://doi.org/10.5281/zenodo.246
 Proposed DAVS-MPS routes: Riemann Hypothesis, Birch and Swinnerton-Dyer, Yang–Mills, Navier–Stokes, P vs NP, Hodge, and an alternative investigation of the established Poincaré theorem.
 The Lean files contain scoped mathematical lemmas, not complete proofs of the seven problems. Remaining unrestricted proof obligations are open.
 National Defence Technologies Python modules are excluded for author confidentiality. No specific Ministry order or legal classification is asserted.
-This is a private independent Mathlib-dependent review repository, not an upstream submission. No public license granted.
+This public repository contains an independent Mathlib review project. The four files in `formal/` match the saved SGM V2.0 review archive byte for byte. The Python software, manuscripts and workbook companion are packaged separately. No public license has been granted.
 The complete local review archive and original manuscripts must be transferred separately if not present here.
 Lean version 4.19.0; Mathlib revision c44e0c8ee63ca166450922a373c7409c5d26b00b.
