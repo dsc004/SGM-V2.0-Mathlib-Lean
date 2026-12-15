@@ -1,4 +1,6 @@
-[Research divisions](../RESEARCH.md)  
+**[TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md)**  
+*The Laws of Reality*
+
 **[PHYSMATICS](../README.md)** · [Cosmostellar](../cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](../molecular-biophysmatics/README.md) · [Super Bioware](../super-bioware/README.md)
 
 ---
@@ -9,7 +11,7 @@
 
 ## Individual Zenodo records
 
-Open a record to see its deposited files and version details. Links follow the [Division directory](../RESEARCH.md) · [DOI register](../REFERENCES.md). The GitHub review copies below have been checked against the SGM bundle only.
+Open a record to see its deposited files and version details. Links follow the [TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md) · [DOI register](../REFERENCES.md). The GitHub review copies below have been checked against the SGM bundle only.
 
 - [Birch and Swinnerton-Dyer](https://zenodo.org/records/25091504)
 - [Navier–Stokes](https://zenodo.org/records/25092493)

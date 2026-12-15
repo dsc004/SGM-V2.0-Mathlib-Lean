@@ -1,4 +1,6 @@
-[Research divisions](../RESEARCH.md)  
+**[TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md)**  
+*The Laws of Reality*
+
 [PHYSMATICS](../README.md) · [Cosmostellar](../cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](../molecular-biophysmatics/README.md) · **[Super Bioware](../super-bioware/README.md)**
 
 ---
@@ -31,4 +33,4 @@ When movement becomes difficult, which signals still convey a person’s intende
 
 ---
 
-[Division directory](../RESEARCH.md) · [Related work on multimodal measurements](../molecular-biophysmatics/MED.md)
+[TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md) · [Related work on multimodal measurements](../molecular-biophysmatics/MED.md)

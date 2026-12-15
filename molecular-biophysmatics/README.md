@@ -1,4 +1,6 @@
-[Research divisions](../RESEARCH.md)  
+**[TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md)**  
+*The Laws of Reality*
+
 [PHYSMATICS](../README.md) · [Cosmostellar](../cosmostellar/README.md) · **[Molecular Biophysmatics & Nanotechnology](../molecular-biophysmatics/README.md)** · [Super Bioware](../super-bioware/README.md)
 
 ---
@@ -29,4 +31,4 @@ Could small changes across several clinical measurements reveal a pattern before
 
 ---
 
-[Division directory](../RESEARCH.md) · [PHYSMATICS · SGM](../README.md) · [Cosmostellar Research and Development Division](../cosmostellar/README.md)
+[TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md) · [PHYSMATICS · SGM](../README.md) · [Cosmostellar Research and Development Division](../cosmostellar/README.md)

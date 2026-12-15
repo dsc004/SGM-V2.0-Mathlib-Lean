@@ -1,4 +1,6 @@
-[Research divisions](../RESEARCH.md)  
+**[TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md)**  
+*The Laws of Reality*
+
 [PHYSMATICS](../README.md) · **[Cosmostellar](../cosmostellar/README.md)** · [Molecular Biophysmatics & Nanotechnology](../molecular-biophysmatics/README.md) · [Super Bioware](../super-bioware/README.md)
 
 ---
@@ -48,4 +50,4 @@ Each star near Sagittarius A* carries a record of the gravity it has experienced
 
 ---
 
-[Division directory](../RESEARCH.md) · [PHYSMATICS · SGM](../README.md) · [Manuscripts](../manuscripts/INDEX.md) · [DOI register](../REFERENCES.md)
+[TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md) · [PHYSMATICS · SGM](../README.md) · [Manuscripts](../manuscripts/INDEX.md) · [DOI register](../REFERENCES.md)
