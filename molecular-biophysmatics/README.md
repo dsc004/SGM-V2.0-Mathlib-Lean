@@ -15,6 +15,14 @@ Bismuth has a distinctive clinical signature. It stands out on an X-ray. What ch
 
 This study begins with three short bonds and three more distant neighbours in bismuth’s crystal structure. It follows the element through its electronic properties and medical applications, including research into nanoparticle contrast agents for CT. The proposed GEN-4D geometry offers a comparison with the measured crystal structure. Its physical interpretation remains an open question.
 
+## [Multi-modal Entropy Difference (MED)](MED.md)
+
+*Before the signs agree*
+
+Could small changes across several clinical measurements reveal a pattern before any one finding becomes decisive? MED proposes a dimensionless index for testing that question against a defined reference population. Its diagnostic value remains to be established.
+
+[Medical Version 1.3 on Zenodo](https://zenodo.org/records/24939312)
+
 ---
 
 [Project overview](../README.md) · [Cosmostellar Research and Development Division](../cosmostellar/README.md)

@@ -51,6 +51,7 @@ The author reports publishing the [SGM V2.0 software and supplements](https://ze
 ## [Molecular Biophysmatics & Nanotechnology Research Division](molecular-biophysmatics/README.md)
 
 - [The Immortal Bismuth](molecular-biophysmatics/README.md#the-immortal-bismuth)
+- [Multi-modal Entropy Difference (MED)](molecular-biophysmatics/MED.md)
 
 ## Run the seven manuscript checks
 

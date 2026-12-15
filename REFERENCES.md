@@ -29,6 +29,10 @@ The following entries connect the seven research tracks to the author's earlier 
 - [The Womb of Singularity](cosmostellar/README.md#the-womb-of-singularity) · [10.5281/zenodo.25154288](https://doi.org/10.5281/zenodo.25154288)
 - [The Pulse of the Horizon](cosmostellar/README.md#the-pulse-of-the-horizon) · [10.5281/zenodo.25168134](https://doi.org/10.5281/zenodo.25168134)
 
+## Molecular Biophysmatics & Nanotechnology Research Division
+
+- [Multi-modal Entropy Difference (MED)](molecular-biophysmatics/MED.md) · Medical Version 1.3 · [10.5281/zenodo.24939312](https://doi.org/10.5281/zenodo.24939312)
+
 ## External benchmark
 
 Clay Mathematics Institute, [The Millennium Prize Problems](https://www.claymath.org/millennium-problems/) and [official problem descriptions](https://www.claymath.org/resource/book-title-the-millennium-prize-problems/). Poincaré is an established theorem; the other proposed research routes require independent mathematical verification. This repository is not a Clay prize submission or an upstream Mathlib contribution.
