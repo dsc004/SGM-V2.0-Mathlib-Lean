@@ -1,0 +1,20 @@
+# Molecular Biophysmatics & Nanotechnology Research Division
+
+**PHYSMATICS · TESSERACT DEV MODEL GEN-4D**  
+Dr. Dhaval S. Chaudhari
+
+How does the arrangement of atoms shape what a physician sees on a scan? This division explores how molecular structure, bonding and particle size influence the behaviour of materials in biological settings.
+
+## The Immortal Bismuth
+
+*The million years of secrecy*
+
+**Research preprint · v1.4 · 15 December 2026 · Not peer reviewed**
+
+Bismuth has a distinctive clinical signature. It stands out on an X-ray. What changes when the same element takes the form of a crystal, a medicinal compound or a nanoparticle?
+
+This study begins with three short bonds and three more distant neighbours in bismuth’s crystal structure. It follows the element through its electronic properties and medical applications, including research into nanoparticle contrast agents for CT. The proposed GEN-4D geometry offers a comparison with the measured crystal structure. Its physical interpretation remains an open question.
+
+---
+
+[Project overview](../README.md) · [Cosmostellar Research and Development Division](../cosmostellar/README.md)

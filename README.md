@@ -48,6 +48,10 @@ The author reports publishing the [SGM V2.0 software and supplements](https://ze
 - [The Womb of Singularity](cosmostellar/README.md#the-womb-of-singularity)
 - [The Pulse of the Horizon](cosmostellar/README.md#the-pulse-of-the-horizon)
 
+## [Molecular Biophysmatics & Nanotechnology Research Division](molecular-biophysmatics/README.md)
+
+- [The Immortal Bismuth](molecular-biophysmatics/README.md#the-immortal-bismuth)
+
 ## Run the seven manuscript checks
 
 Use Python 3.10 or newer. The default check needs only [SGM_Seven.py](SGM_Seven.py) and the Python standard library. Run from the repository root.
