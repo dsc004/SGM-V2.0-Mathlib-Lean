@@ -1,5 +1,5 @@
 PHYSMATICS | RESEARCH AND DEVELOPMENT DIVISION  
-TESSERACT DEV MODEL GEN-4D PROJECT
+TESSERACT DEV MODEL GEN-4D PROJECT | THE LAWS OF REALITY
 
 # THE SUPER GOD MINIMA
 
@@ -14,7 +14,7 @@ I.C.U. and Critical Care Consultant
 
 Interdisciplinary Independent Researcher in Quantum Mechanics, Thermodynamics, Relativity, Hawking Radiation, Cosmostellar Research, Molecular Biophysics, and In-Depth Investigations into Previously Unexplored Neurohormonal Interconnections.
 A Multidisciplinary Approach to Innovative Medicine, Physics, Mathematics and Their Proposed Scientific Co-Applications.
-PHYSMATICS | Research and Development Division | TESSERACT DEV MODEL GEN-4D PROJECT
+PHYSMATICS | Research and Development Division | TESSERACT DEV MODEL GEN-4D PROJECT | THE LAWS OF REALITY
 Surat, Gujarat, India – 395010
 
 **PREPRINT - NOT PEER-REVIEWED - FOR INDEPENDENT VERIFICATION ONLY**
@@ -25,11 +25,17 @@ SGM V2.0 is prepared for independent mathematical examination, computational rep
 
 The primary objective is to invite mathematical scrutiny, identify potential counterexamples, examine the original derivations and evaluate the proposed DAVS-MPS framework. The PHYSMATICS Research Synthesis Engine (PRSE) supports documentation and reproducibility; it does not independently certify proofs. Constructive criticism, falsification and scientific collaboration are welcomed.
 
+## Research origins and chronology (author's account)
+
+The author traces the beginning of the TESSERACT DEV MODEL GEN-4D PROJECT — THE LAWS OF REALITY to approximately mid-October 2026. News concerning the Riemann Hypothesis prompted him to revisit an intuition he had already developed, recognizing the need for rigorous mathematical methods to express and test it. He recalls developing his first proposed Riemann Hypothesis resolution within approximately nine days, followed by preliminary resolution pathways for the other six Millennium Problems within the following 48 hours.
+
+This chronology records the author's recollection of the initial conceptual breakthroughs, not the completion or independent validation of the seven proofs. Subsequent handwritten derivations, AI-assisted mathematical development, computational falsification, manuscript revisions and formalization constitute the continuing research programme.
+
 ## Citation and research provenance
 
 Parent project DOI: [10.5281/zenodo.24648772](https://doi.org/10.5281/zenodo.24648772). Software DOI: 10.5281/zenodo.25244941 (author-reported reserved draft, unpublished).
 
-[Seven problem manuscripts and DOI register](REFERENCES.md) | [PRSE and original handwritten/AI-assisted research declaration](PRSE.md)
+[Seven problem manuscripts and DOI register](REFERENCES.md) | [Exact manuscript transfer register](manuscripts/INDEX.md) | [PRSE and original handwritten/AI-assisted research declaration](PRSE.md)
 
 ## Scope and present status
 
