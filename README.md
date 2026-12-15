@@ -25,13 +25,11 @@ SGM V2.0 is prepared for independent mathematical examination, computational rep
 
 The primary objective is to invite mathematical scrutiny, identify potential counterexamples, examine the original derivations and evaluate the proposed DAVS-MPS framework. The PHYSMATICS Research Synthesis Engine (PRSE) supports documentation and reproducibility; it does not independently certify proofs. Constructive criticism, falsification and scientific collaboration are welcomed.
 
-## Research origins and chronology (author's account)
+## Author's preface
 
-By approximately mid-October 2026, the author was already developing the TESSERACT DEV MODEL GEN-4D PROJECT — THE LAWS OF REALITY, and was investigating unresolved questions concerning planetary orbital geometry and dynamics. During this work, news reports of a purported solution to the Riemann Hypothesis drew his attention to a visual and geometric similarity between planetary orbital patterns and three-dimensional graphical representations of the behavior of the Riemann zeta function.
+[The Genesis of an Unanticipated Mathematical Journey: From Planetary Orbitals to the Seven Gates of Infinity](AUTHOR_PREFACE.md)
 
-The author hypothesized that a mathematical connection might underlie this resemblance. Rather than beginning with the Millennium Problems as isolated challenges, he approached the Riemann Hypothesis through the existing Tesseract research framework and sought appropriate mathematical methods to express, investigate and test that intuition. He recalls developing his first proposed resolution of the Riemann Hypothesis within approximately nine days, followed by preliminary resolution pathways for the other six Millennium Problems within the following 48 hours.
-
-This account distinguishes the original research programme from the subsequent Millennium Problem investigations. It records the author's recollection of the conceptual breakthroughs, not independently established proof completion. The observed resemblance motivated the investigation but does not itself demonstrate a mathematical or physical correspondence. Subsequent handwritten derivations, AI-assisted mathematical development, computational falsification, manuscript revisions and formalization constitute the continuing research programme.
+The first-person preface traces the evolution of PHYSMATICS from planetary orbital investigations to PHYSMATOSCOPEIA-4D, DAVS-MPS, CUMS GEN-4D and the proposed minima, Maxima and Ultima frameworks. It replaces the earlier rapid-solution chronology; it describes research motivations and hypotheses, not independently certified results.
 
 ## Citation and research provenance
 
