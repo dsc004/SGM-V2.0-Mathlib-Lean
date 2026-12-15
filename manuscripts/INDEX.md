@@ -1,3 +1,8 @@
+[Research divisions](../RESEARCH.md)  
+**[PHYSMATICS](../README.md)** · [Cosmostellar](../cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](../molecular-biophysmatics/README.md) · [Super Bioware](../super-bioware/README.md)
+
+---
+
 # The Seven Gates of Infinity
 
 [Download the Python supplement](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/SGM_Seven.py) · [Run instructions](../README.md#run-the-seven-manuscript-checks)

@@ -1,3 +1,8 @@
+[Research divisions](RESEARCH.md)  
+**[PHYSMATICS](README.md)** · [Cosmostellar](cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](molecular-biophysmatics/README.md) · [Super Bioware](super-bioware/README.md)
+
+---
+
 # The Seven Gates of Infinity | Related manuscripts and DOI register
 
 Dr. Dhaval S. Chaudhari, PHYSMATICS, TESSERACT DEV MODEL GEN-4D.

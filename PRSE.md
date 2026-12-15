@@ -1,3 +1,8 @@
+[Research divisions](RESEARCH.md)  
+**[PHYSMATICS](README.md)** · [Cosmostellar](cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](molecular-biophysmatics/README.md) · [Super Bioware](super-bioware/README.md)
+
+---
+
 # PHYSMATICS Research Synthesis Engine (PRSE)
 
 PRSE (formerly Auto-Thesis) is the research compilation, manuscript preparation, evidence preservation and reproducibility utility in THE SUPER GOD MINIMA (SGM V2.0). It supports an independent medical professional and interdisciplinary researcher managing 30+ projects.

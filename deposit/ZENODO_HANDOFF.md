@@ -1,3 +1,8 @@
+[Research divisions](../RESEARCH.md)  
+**[PHYSMATICS](../README.md)** · [Cosmostellar](../cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](../molecular-biophysmatics/README.md) · [Super Bioware](../super-bioware/README.md)
+
+---
+
 # SGM V2.0 | Existing Zenodo draft metadata handoff
 
 **Target reserved DOI: 10.5281/zenodo.25244941.** The author reports uploading SGM V2.0 to this draft on 16 December 2026. Publication, uploaded bytes and draft metadata have not been independently checked. Do not create a new deposit or replace existing files.

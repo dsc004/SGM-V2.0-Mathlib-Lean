@@ -1,3 +1,8 @@
+[Research divisions](RESEARCH.md)  
+**[PHYSMATICS](README.md)** · [Cosmostellar](cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](molecular-biophysmatics/README.md) · [Super Bioware](super-bioware/README.md)
+
+---
+
 PHYSMATICS | RESEARCH AND DEVELOPMENT DIVISION  
 TESSERACT DEV MODEL GEN-4D PROJECT | THE LAWS OF REALITY  
 

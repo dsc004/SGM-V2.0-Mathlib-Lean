@@ -1,3 +1,8 @@
+[Research divisions](../RESEARCH.md)  
+[PHYSMATICS](../README.md) · [Cosmostellar](../cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](../molecular-biophysmatics/README.md) · **[Super Bioware](../super-bioware/README.md)**
+
+---
+
 # Super Bioware Technological Research Division
 
 *Reading the living signal*
