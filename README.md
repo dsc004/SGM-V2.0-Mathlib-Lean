@@ -27,9 +27,11 @@ The primary objective is to invite mathematical scrutiny, identify potential cou
 
 ## Research origins and chronology (author's account)
 
-The author traces the beginning of the TESSERACT DEV MODEL GEN-4D PROJECT — THE LAWS OF REALITY to approximately mid-October 2026. News concerning the Riemann Hypothesis prompted him to revisit an intuition he had already developed, recognizing the need for rigorous mathematical methods to express and test it. He recalls developing his first proposed Riemann Hypothesis resolution within approximately nine days, followed by preliminary resolution pathways for the other six Millennium Problems within the following 48 hours.
+By approximately mid-October 2026, the author was already developing the TESSERACT DEV MODEL GEN-4D PROJECT — THE LAWS OF REALITY, and was investigating unresolved questions concerning planetary orbital geometry and dynamics. During this work, news reports of a purported solution to the Riemann Hypothesis drew his attention to a visual and geometric similarity between planetary orbital patterns and three-dimensional graphical representations of the behavior of the Riemann zeta function.
 
-This chronology records the author's recollection of the initial conceptual breakthroughs, not the completion or independent validation of the seven proofs. Subsequent handwritten derivations, AI-assisted mathematical development, computational falsification, manuscript revisions and formalization constitute the continuing research programme.
+The author hypothesized that a mathematical connection might underlie this resemblance. Rather than beginning with the Millennium Problems as isolated challenges, he approached the Riemann Hypothesis through the existing Tesseract research framework and sought appropriate mathematical methods to express, investigate and test that intuition. He recalls developing his first proposed resolution of the Riemann Hypothesis within approximately nine days, followed by preliminary resolution pathways for the other six Millennium Problems within the following 48 hours.
+
+This account distinguishes the original research programme from the subsequent Millennium Problem investigations. It records the author's recollection of the conceptual breakthroughs, not independently established proof completion. The observed resemblance motivated the investigation but does not itself demonstrate a mathematical or physical correspondence. Subsequent handwritten derivations, AI-assisted mathematical development, computational falsification, manuscript revisions and formalization constitute the continuing research programme.
 
 ## Citation and research provenance
 
