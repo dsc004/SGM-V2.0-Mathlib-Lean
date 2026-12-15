@@ -1,5 +1,14 @@
-# THE SUPER GOD MINIMA | SGM V2.0
-## Proposed Solutions to the Seven Millennium Problems
+PHYSMATICS | RESEARCH AND DEVELOPMENT DIVISION  
+TESSERACT DEV MODEL GEN-4D PROJECT
+
+# THE SUPER GOD MINIMA
+
+## The Seven Gates of Infinity
+
+### Proposed Proofs and Mathematical Resolution Pathways for All Seven Millennium Problems
+
+**SGM V2.0 | DAVS-MPS**
+
 Dr. Dhaval S. Chaudhari, M.B.B.S., M.D. (Medicine)
 I.C.U. and Critical Care Consultant
 
@@ -8,7 +17,21 @@ A Multidisciplinary Approach to Innovative Medicine, Physics, Mathematics and Th
 PHYSMATICS | Research and Development Division | TESSERACT DEV MODEL GEN-4D PROJECT
 Surat, Gujarat, India – 395010
 
-PREPRINT - NOT PEER-REVIEWED - FOR INDEPENDENT VERIFICATION ONLY
+**PREPRINT - NOT PEER-REVIEWED - FOR INDEPENDENT VERIFICATION ONLY**
+
+## Purpose of submission
+
+SGM V2.0 is prepared for independent mathematical examination, computational reproducibility, formal verification and critical evaluation of the author's proposed solutions to all seven Millennium Problems, including an alternative mathematical approach to the established Poincaré theorem.
+
+The primary objective is to invite mathematical scrutiny, identify potential counterexamples, examine the original derivations and evaluate the proposed DAVS-MPS framework. The PHYSMATICS Research Synthesis Engine (PRSE) supports documentation and reproducibility; it does not independently certify proofs. Constructive criticism, falsification and scientific collaboration are welcomed.
+
+## Citation and research provenance
+
+Parent project DOI: [10.5281/zenodo.24648772](https://doi.org/10.5281/zenodo.24648772). Software DOI: 10.5281/zenodo.25244941 (author-reported reserved draft, unpublished).
+
+[Seven problem manuscripts and DOI register](REFERENCES.md) | [PRSE and original handwritten/AI-assisted research declaration](PRSE.md)
+
+## Scope and present status
 
 Proposed DAVS-MPS routes: Riemann Hypothesis, Birch and Swinnerton-Dyer, Yang–Mills, Navier–Stokes, P vs NP, Hodge, and an alternative investigation of the established Poincaré theorem.
 The Lean files contain scoped mathematical lemmas, not complete proofs of the seven problems. Remaining unrestricted proof obligations are open.
