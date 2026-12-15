@@ -31,7 +31,7 @@ Select a title to download the Word document from the [SGM V2.0](https://doi.org
 
 ## Questions for independent review
 
-The 24 scoped formal statements do not constitute complete proofs. The supplement runs the original Python tests. The workbook companion remains separate.
+The 24 scoped formal statements do not constitute complete proofs. The supplement runs the original Python tests. [Download the four workbooks and source CSV](../workbooks/INDEX.md).
 
 ### Riemann Hypothesis
 

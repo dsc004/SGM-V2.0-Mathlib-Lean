@@ -1,18 +1,83 @@
-# Workbook companion | exact transfer register
+# SGM V2.0 workbooks and source data
 
-The Super God minima | The Seven Gates of Infinity
+The four workbooks contain 22 sheets and 15,231 formula cells. These counts describe the files. They do not establish numerical accuracy or mathematical proofs.
 
-Four original XLSX workbooks and one CSV source grid were recovered and packaged without edits in the local SGM_V2.0_Workbook_Companion.zip (769731 bytes; SHA-256 71ed25ca1c98034ebda365d112003ffae10eb0fd67afc11a633f5f75a7b6fe83). The three core SGM workbooks and the CSV match the archived private-master manifest. The Library lookup workbook has a newly calculated checksum. All XLSX files passed ZIP integrity checks. The core workbooks contain 18 sheets and 15,218 formula cells. The source CSV has 14,400 data rows. These are integrity and inventory checks, not a fresh numerical validation or mathematical proof.
+## Downloads
 
-**Transfer status: local archive verified; workbook and CSV bytes not yet uploaded to GitHub.** Do not treat this index as a substitute for the original files.
+### [SGM Research](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/workbooks/SGM_Research.xlsx)
 
-| Exact target | Bytes | Sheets | Formula cells | SHA-256 |
-|---|---:|---:|---:|---|
-| workbooks/SGM_Research.xlsx | 11479 | 5 | 97 | d74a36860b6a38edc291a40433560fe20ec236e6bd0df782c70bea4c730f8366 |
-| workbooks/SGM_Physmatoscopeia.xlsx | 30027 | 11 | 710 | 3f1167922bc75b5476ca08c743efefded86166125cbdd1e68d3a301838c6985c |
-| workbooks/SGM_Inventory.xlsx | 785656 | 2 | 14411 | 0762e1a07a098b40ab6518dceceef6091d7f082736845b6a8618b9680375092d |
-| source_data/14400_entries_Planck_Synchronous_With_Numerical_Values.csv | 8498284 | — | — | f47440b371a5bcba69b2bf7d8e7b7837014f1a51ae9012a5344b36547187a13b |
-| source_data/DAVS_MPS_Planck_Lookup.xlsx | 15548 | 4 | 13 | 88df0d35f517d816c758c5fc7009f4bf5410d9dbdf30d7530c501b722c18c450 |
+XLSX · 5 sheets · 97 formula cells
+
+<details>
+<summary>File size and SHA-256</summary>
+
+11479 bytes
+
+```text
+d74a36860b6a38edc291a40433560fe20ec236e6bd0df782c70bea4c730f8366
+```
+
+</details>
+
+### [SGM Physmatoscopeia](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/workbooks/SGM_Physmatoscopeia.xlsx)
+
+XLSX · 11 sheets · 710 formula cells
+
+<details>
+<summary>File size and SHA-256</summary>
+
+30027 bytes
+
+```text
+3f1167922bc75b5476ca08c743efefded86166125cbdd1e68d3a301838c6985c
+```
+
+</details>
+
+### [SGM Inventory](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/workbooks/SGM_Inventory.xlsx)
+
+XLSX · 2 sheets · 14,411 formula cells
+
+<details>
+<summary>File size and SHA-256</summary>
+
+785656 bytes
+
+```text
+0762e1a07a098b40ab6518dceceef6091d7f082736845b6a8618b9680375092d
+```
+
+</details>
+
+### [Planck source grid](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/source_data/14400_entries_Planck_Synchronous_With_Numerical_Values.csv)
+
+CSV · 14,400 rows · 12 columns
+
+<details>
+<summary>File size and SHA-256</summary>
+
+8498284 bytes
+
+```text
+f47440b371a5bcba69b2bf7d8e7b7837014f1a51ae9012a5344b36547187a13b
+```
+
+</details>
+
+### [DAVS-MPS Planck Lookup](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/source_data/DAVS_MPS_Planck_Lookup.xlsx)
+
+XLSX · 4 sheets · 13 formula cells
+
+<details>
+<summary>File size and SHA-256</summary>
+
+15548 bytes
+
+```text
+88df0d35f517d816c758c5fc7009f4bf5410d9dbdf30d7530c501b722c18c450
+```
+
+</details>
 
 ## Workbook contents
 
@@ -21,4 +86,8 @@ Four original XLSX workbooks and one CSV source grid were recovered and packaged
 - SGM_Inventory: Inventory, Pairs.
 - DAVS_MPS_Planck_Lookup: MPS Lookup, Row Permutations, Col Permutations, Planck Values.
 
-The mislabeled XLSX duplicate of the source CSV is omitted. All original files remain preserved. Unrelated confidential private-master material is excluded. See [manuscript transfer register](../manuscripts/INDEX.md) and [DOI register](../REFERENCES.md). Further supplementary materials must be transferred and independently verified before declaring the repository complete.
+## Source
+
+Original files from the workbook companion in the [SGM V2.0 package](https://doi.org/10.5281/zenodo.25244941). Each SHA-256 digest matches the companion manifest. The CSV is included once in its original format.
+
+[Seven manuscripts](../manuscripts/INDEX.md) · [Python supplement](../SGM_Seven.py) · [DOI register](../REFERENCES.md)
