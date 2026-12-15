@@ -1,5 +1,6 @@
 PHYSMATICS | RESEARCH AND DEVELOPMENT DIVISION  
-TESSERACT DEV MODEL GEN-4D PROJECT | THE LAWS OF REALITY
+TESSERACT DEV MODEL GEN-4D PROJECT | THE LAWS OF REALITY  
+[Research programme and divisions](RESEARCH.md)
 
 # THE SUPER GOD MINIMA
 
@@ -43,15 +44,11 @@ The author reports publishing the [SGM V2.0 software and supplements](https://ze
 
 [Zenodo metadata handoff for the existing draft](deposit/ZENODO_HANDOFF.md) | [Prepared related identifiers and software metadata](deposit/zenodo-metadata.json)
 
-## [Cosmostellar Research and Development Division](cosmostellar/README.md)
+## [PHYSMATICS research divisions](RESEARCH.md)
 
-- [The Womb of Singularity](cosmostellar/README.md#the-womb-of-singularity)
-- [The Pulse of the Horizon](cosmostellar/README.md#the-pulse-of-the-horizon)
-
-## [Molecular Biophysmatics & Nanotechnology Research Division](molecular-biophysmatics/README.md)
-
-- [The Immortal Bismuth](molecular-biophysmatics/README.md#the-immortal-bismuth)
-- [Multi-modal Entropy Difference (MED)](molecular-biophysmatics/MED.md)
+- [Cosmostellar Research and Development](cosmostellar/README.md)
+- [Molecular Biophysmatics & Nanotechnology](molecular-biophysmatics/README.md)
+- [Super Bioware Technological Research](super-bioware/README.md)
 
 ## Run the seven manuscript checks
 

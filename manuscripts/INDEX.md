@@ -1,3 +1,5 @@
+[PHYSMATICS](../README.md) › [Research divisions](../RESEARCH.md) › Mathematical foundations
+
 # The Seven Gates of Infinity
 
 [Download the Python supplement](https://raw.githubusercontent.com/dsc004/SGM-V2.0-Mathlib-Review/main/SGM_Seven.py) · [Run instructions](../README.md#run-the-seven-manuscript-checks)
