@@ -34,3 +34,5 @@ Could small changes across several clinical measurements reveal a pattern before
 ---
 
 [TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md) · [PHYSMATICS · SGM](../README.md) · [Cosmostellar Research and Development Division](../cosmostellar/README.md)
+
+**Research rights:** [PHYSMATICS Research and Academic Evaluation License](../LICENSE-RESEARCH.md) applies to public original non-Millennium, non-defence research descriptions. Existing permissions and separate confidential collaboration terms remain unchanged.
