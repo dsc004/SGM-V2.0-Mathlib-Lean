@@ -23,6 +23,10 @@ All seven original review manuscripts are downloadable from the [source index](.
 
 ## DAVS-MPS ROUTE — research products and equation continuity
 
+**Short glossary:** D — Dual-state (counterpart states); A — Algebraic (relationships and operations); V — Vector (ordered state representation); S — System (linked rules and diagnostics). M — Mathematical; P — Positioning; S — System (locating a quantity, its counterparts, transformations and dependencies within a derivation). DAVS = Dual-State Algebraic Vector System; MPS = Mathematical Positioning System. RRD = Ramanujan–Riemann–DAVS; RRDF = Ramanujan–Riemann–DAVS with F-Grassmann made explicit (see [RRDF](#rrdf-priority-register)). Fg = F-Grassmann displacement face; M = length-ratio diagnostic, distinct from the M in MPS.
+
+[Independent CUMS-GEN 4D ROUTE](CUMS-ROUTE.md) · [General research license and exceptions](../LICENSE-RESEARCH.md). The Millennium-specific material on this page is excluded from the license extension.
+
 The purpose of this section is to identify what emerged during the investigation of each question, why it was developed, and what it may be used for. It is a **product-reference catalogue**, not a duplicate of the seven papers or a list of seven newly established theorems. Full derivations and numerical examples remain in the original manuscripts; the links retain their versioned equation ancestry.
 
 The historical pathway is planetary-orbital investigations → geometric resemblance to the Riemann research → Riemann–Ramanujan–DAVS → F-Grassmann and RRDF → Rotating Cyclical Fg (The Turning Faces) → question-specific variants → DAVS-MPS routes. The author’s account is in [Author's Preface](../AUTHOR_PREFACE.md). See also [manuscript versions and downloadable originals](../manuscripts/INDEX.md#sgm-review-manuscripts).
