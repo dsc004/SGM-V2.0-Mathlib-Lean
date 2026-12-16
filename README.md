@@ -3,20 +3,44 @@
 
 **[PHYSMATICS](physmatics/README.md)** · [Cosmostellar](cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](molecular-biophysmatics/README.md) · [Super Bioware Nanotechnology](super-bioware/README.md)
 
----
-
-[PHYSMATICS Research and Development Division](physmatics/README.md) · [Physmatoscopeia · Dean’s Rounds](physmatics/README.md#deans-rounds)
-
 # The 7 Questions of the Galaxy
 
 **The Super God Minima — The Guardian of the 7 Gates**  
 *The Seven Gates of Infinity*
 
-### Proposed Proofs and Mathematical Resolution Pathways for All Seven Millennium Problems
+**SGM V2.0 · DAVS-MPS · 2.0.0-rc.1**
 
-**SGM V2.0 | DAVS-MPS | 2.0.0-rc.1 (release candidate)**
+Dr. Dhaval S. Chaudhari, M.B.B.S., M.D. (Medicine) · Independent Researcher
 
-[Version and release register](VERSIONING.md) · Historical component versions and dependency pins are distinct from the public review version.
+**Proposed mathematical routes · Preprints · Not peer-reviewed**
+
+## Latest mathematical review
+
+[**RH.09 — Rigidity review bridge**](RH09-REVIEW.md) · [Lean source](formal/ReviewBridge.lean)
+
+Exact algebraic lemma, quantitative bound and counterexample; compiler check pending. The global Riemann Hypothesis implication remains open.
+
+## Six Millennium Problems
+
+- [Riemann Hypothesis](manuscripts/INDEX.md#riemann-hypothesis)
+- [Birch and Swinnerton-Dyer Conjecture](manuscripts/INDEX.md#birch-and-swinnerton-dyer-conjecture)
+- [Yang–Mills and Mass Gap](manuscripts/INDEX.md#yangmills-and-mass-gap)
+- [Navier–Stokes Equations](manuscripts/INDEX.md#navierstokes-equations)
+- [P vs NP](manuscripts/INDEX.md#p-vs-np)
+- [Hodge Conjecture](manuscripts/INDEX.md#hodge-conjecture)
+
+[**Poincaré Conjecture — alternative route to the established theorem**](manuscripts/INDEX.md#poincaré-conjecture)
+
+## Explore and verify
+
+[Physmatoscopeia](physmatics/README.md) · [DAVS-MPS](physmatics/DERIVATIONS.md#davs-mps-route--research-products-and-equation-continuity) · [RRDF](physmatics/DERIVATIONS.md#rrdf-priority-register) · [CUMS-GEN 4D](physmatics/CUMS-ROUTE.md)
+
+[Manuscripts](manuscripts/INDEX.md) · [Python supplement](SGM_Seven.py) · [Workbooks](workbooks/INDEX.md) · [DOIs](REFERENCES.md) · [Version register](VERSIONING.md)
+
+Independent review, counterexamples and research/evaluation licensing enquiries are welcome. No claim of seven independently verified proofs or production-ready security technology.
+
+<details>
+<summary>Full research background, verification instructions, provenance and rights</summary>
 
 Dr. Dhaval S. Chaudhari, M.B.B.S., M.D. (Medicine)
 I.C.U. and Critical Care Consultant
@@ -98,3 +122,5 @@ Lean version 4.19.0; Mathlib revision c44e0c8ee63ca166450922a373c7409c5d26b00b.
 [Super Bioware Nanotechnology · Institutional projects](super-bioware/README.md#institutional-projects)
 
 [Independent CUMS-GEN 4D ROUTE](physmatics/CUMS-ROUTE.md) · [DAVS-MPS glossary and research products](physmatics/DERIVATIONS.md#davs-mps-route--research-products-and-equation-continuity)
+
+</details>
