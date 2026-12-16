@@ -127,8 +127,23 @@ def execute(problem,out,manifest,atlas=None,atlas_hash=None,variable='x'):
     return report
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__); p.add_argument('--problem',required=True); p.add_argument('--out',type=Path); p.add_argument('--memory',type=Path,default=ROOT/'SGM_MEMORY_MANIFEST.json'); p.add_argument('--atlas',type=Path); p.add_argument('--atlas-sha256'); p.add_argument('--variable',default='x'); a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__); p.add_argument('--problem',required=True); p.add_argument('--out',type=Path); p.add_argument('--memory',type=Path,default=ROOT/'SGM_MEMORY_MANIFEST.json'); p.add_argument('--atlas',type=Path); p.add_argument('--atlas-sha256'); p.add_argument('--variable',default='x'); p.add_argument('--exporter',type=Path); p.add_argument('--templates',type=Path); p.add_argument('--authorize-export',action='store_true'); a=p.parse_args()
+    if any((a.exporter,a.templates,a.authorize_export)) and not all((a.exporter,a.templates,a.authorize_export)): p.error('private signed-template export requires exporter, templates and explicit authorization')
     if bool(a.atlas)!=bool(a.atlas_sha256): p.error('atlas and independently retained digest required together')
-    execute(a.problem,a.out or Path.cwd()/'SGM_runs'/uuid.uuid4().hex,a.memory,a.atlas,a.atlas_sha256,a.variable)
+    out=(a.out or Path.cwd()/'SGM_runs'/uuid.uuid4().hex).resolve()
+    execute(a.problem,out,a.memory,a.atlas,a.atlas_sha256,a.variable)
+    if a.authorize_export:
+        evidence=out/'export_evidence'; evidence.mkdir()
+        (evidence/'integration.json').write_bytes((out/'integration.json').read_bytes())
+        for source in sorted((out/'diagnostics').glob('*.json')):
+            (evidence/source.name).write_bytes(source.read_bytes())
+        proof=json.loads((out/'proof_input.json').read_text(encoding='utf-8'))
+        proof['owner_authorized_export']=True
+        write(out/'authorized_proof_input.json',proof)
+        cmd=[sys.executable,'-I',str(a.exporter.resolve()),'--templates',str(a.templates.resolve()),'--proof',str(out/'authorized_proof_input.json'),'--evidence',str(evidence),'--out',str(out/'documents')]
+        r=subprocess.run(cmd,capture_output=True,text=True,timeout=360)
+        (out/'export.log').write_text(r.stdout+'\n'+r.stderr,encoding='utf-8')
+        if r.returncode: raise RuntimeError('Private export did not complete; see export.log. Calculation record preserved.')
+        print(r.stdout,end='')
 
 if __name__=='__main__': main()
