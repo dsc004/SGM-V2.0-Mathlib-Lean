@@ -89,7 +89,7 @@ def main():
     p.add_argument('--q',nargs='+',type=int,default=[4,16,64,256,1024]); p.add_argument('--out',type=Path)
     args=p.parse_args()
     rows=[audit(q) for q in args.q]
-    report=dict(banner=BANNER,status='REVIEW_PENDING',proves_RH=False,source='RH v1.3, RH.05–08; numerical benchmark',
+    report=dict(banner=BANNER,status='REVIEW_PENDING',source='RH v1.3, RH.05–08; numerical benchmark',
                 parameters=dict(m=1,sigma=.5,cell=[0,1],t=1,energy_scale=1),
                 table_schema={'spectral':['Q','spectral_radius','F1','F2','peak_T'], 'thermodynamic':['Q','Z','U','S','Cv']},
                 numpy=np.__version__,scipy=scipy.__version__,rows=rows,limitations='Binary64 finite cutoff and sampled numerical peak search; no global peak or infinite-limit proof.')
