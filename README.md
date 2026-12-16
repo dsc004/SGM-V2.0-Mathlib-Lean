@@ -14,6 +14,8 @@ Dr. Dhaval S. Chaudhari, M.B.B.S., M.D. (Medicine) · Independent Researcher
 
 **Candidate proof routes · Research preprints · Independent verification**
 
+**PREPRINT - NOT PEER-REVIEWED - FOR INDEPENDENT VERIFICATION ONLY**
+
 The author expresses confidence in the proposed DAVS-MPS proof pathways. The mathematical record distinguishes established lemmas, reproducible diagnostics and the remaining formal verification targets.
 
 ## Route Registry · RR-01
@@ -40,6 +42,37 @@ SHA-256 of the tested `SGM_Route.py`:
 ```
 607c28925fae0e3f2a342ce41e3deb340b4a07a869b8ae419e7f525032d16ee4
 ```
+
+## Universal Intake & Replay · RR-02
+
+[**SGM_Universal.py**](SGM_Universal.py) extends the local navigation interface to an externally supplied classification atlas and optional local research catalog. It scans the supplied classification records, records coverage and supports deterministic calculation replay. The full atlas and private equation repository remain separately controlled.
+
+The current search stage is lexical retrieval with optional RR-01 structural ranking. Cross-discipline graph-distance ranking is a separate development target. The exact verifier covers bounded univariate rational polynomial identities; other questions receive navigation and a problem-specific verification target.
+
+```sh
+python -I SGM_Universal.py self-test
+python -I SGM_Universal.py route --atlas local_atlas.csv --problem "(x+1)**2=x**2+2*x+1" --context "polynomial identity" --out local_report.json
+python -I SGM_Universal.py replay --atlas local_atlas.csv --report local_report.json
+```
+
+Supply the same local catalog to both commands when using structural routing. Retain input provenance and use an independently retained expected SHA-256 to check atlas bytes. Coverage counts are a completeness control, not source authentication.
+
+## Independent calculation example · RR-03
+
+[**Finite graph verification**](examples/verify_graph.py) provides a reproducible example outside the original research subset. The [public example input](examples/graph_input.json) yields eight spanning trees by both exact Laplacian cofactor calculation and exhaustive enumeration.
+
+```sh
+python -I examples/verify_graph.py examples/graph_input.json
+```
+
+**Verification (16 December 2026):** RR-02 passed 15/15 synthetic controls; RR-01 passed 9/9; the unchanged SGM Seven Gates supplement passed 8/8 regression tests and reproduced 7/7 reference diagnostics. RR-03 reproduced its saved canonical report exactly, with determinant 8, enumeration 8 and residual 0. Human review status: REVIEW_PENDING.
+
+**Append declaration:** RR-02 and RR-03 extend SGM V2.0 without changing its mainframe version, historical source files, release tag or DOI. Private research data and developing mathematical derivations are separate. These verification results concern the executed software and scoped examples.
+
+| Tested source | SHA-256 |
+| --- | --- |
+| `SGM_Universal.py` | `a8d1f0fc537c589ce991a01bcaa96e6e1ee7381f13cd4e9ee0f9fb17c53d9038` |
+| `examples/verify_graph.py` | `72be4c1f17f1f41b7474f516f3d571c35d2583461189ba843b4d966acb2c5521` |
 
 ## Latest mathematical review
 
