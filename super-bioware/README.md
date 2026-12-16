@@ -1,15 +1,24 @@
 **[TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md)**  
 *The Laws of Reality*
 
-[PHYSMATICS](../physmatics/README.md) · [Cosmostellar](../cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](../molecular-biophysmatics/README.md) · **[Super Bioware](../super-bioware/README.md)**
+[PHYSMATICS](../physmatics/README.md) · [Cosmostellar](../cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](../molecular-biophysmatics/README.md) · **[Super Bioware Nanotechnology](../super-bioware/README.md)**
 
 ---
 
-# Super Bioware Technological Research Division
+# Super Bioware Nanotechnological Research Division
 
 *Reading the living signal*
 
 What information survives the journey from a biological event to a sensor, and from the sensor to a clinician? This division explores that question through cardiac timing, clinical acoustics and assistive technology.
+
+## Institutional projects
+
+1. **LSED** — Listening Sonar Emitting Diode
+2. **MOUSLED Pristacles** — Mono Optic Ultrasonar LED
+3. **Bharat Advanced Defence Solnier -MAP360°**  
+   (SOLDIER+ SONAR)
+
+[Institutional collaboration and confidentiality protocol](../INSTITUTIONAL.md)
 
 ## Research foundation
 
@@ -54,4 +63,4 @@ Hospitals, medical colleges, research organisations and professional bodies are 
 
 [TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md) · [Related work on multimodal measurements](../molecular-biophysmatics/MED.md)
 
-[Separate institutional collaboration protocol for LSED, MOUSLED Pristacles and SOLNIER MAP-360°](../INSTITUTIONAL.md)
+

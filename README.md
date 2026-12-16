@@ -1,7 +1,7 @@
 **[TESSERACT DEV MODEL GEN-4D PROJECT](RESEARCH.md)**  
 *The Laws of Reality*
 
-**[PHYSMATICS](physmatics/README.md)** · [Cosmostellar](cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](molecular-biophysmatics/README.md) · [Super Bioware](super-bioware/README.md)
+**[PHYSMATICS](physmatics/README.md)** · [Cosmostellar](cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](molecular-biophysmatics/README.md) · [Super Bioware Nanotechnology](super-bioware/README.md)
 
 ---
 
@@ -91,4 +91,4 @@ Lean version 4.19.0; Mathlib revision c44e0c8ee63ca166450922a373c7409c5d26b00b.
 
 [MED-based studies and clinical collaboration](CLINICAL_COLLABORATION.md) · [Cross-references to other divisions](RESEARCH.md)
 
-Institutional collaboration · [LSED · MOUSLED Pristacles · SOLNIER MAP-360°](INSTITUTIONAL.md)
+[Super Bioware Nanotechnology · Institutional projects](super-bioware/README.md#institutional-projects)

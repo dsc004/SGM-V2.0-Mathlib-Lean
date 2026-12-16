@@ -1,11 +1,13 @@
 **[TESSERACT DEV MODEL GEN-4D PROJECT](RESEARCH.md)**  
 *The Laws of Reality*
 
-**[PHYSMATICS](physmatics/README.md)** · [Cosmostellar](cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](molecular-biophysmatics/README.md) · [Super Bioware](super-bioware/README.md)
+**[PHYSMATICS](physmatics/README.md)** · [Cosmostellar](cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](molecular-biophysmatics/README.md) · [Super Bioware Nanotechnology](super-bioware/README.md)
 
 ---
 
 # Institutional collaboration
+
+[Super Bioware Nanotechnological Research Division](super-bioware/README.md#institutional-projects)
 
 **Dr. Dhaval S. Chaudhari · TESSERACT DEV MODEL GEN-4D PROJECT**
 
@@ -13,9 +15,10 @@ Eligible research institutions, including authorised defence-affiliated organisa
 
 ## Public project names
 
-- **LSED** — Listening Sonar Emitting Diode
-- **MOUSLED Pristacles** — Mono Optic Ultrasonar LED
-- **SOLNIER MAP-360°** — Soldier + Sonar
+1. **LSED** — Listening Sonar Emitting Diode
+2. **MOUSLED Pristacles** — Mono Optic Ultrasonar LED
+3. **Bharat Advanced Defence Solnier -MAP360°**  
+   (SOLDIER+ SONAR)
 
 Only the names and collaboration policy are public here. No institutional affiliation, endorsement, procurement commitment or partnership is implied.
 

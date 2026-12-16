@@ -16,7 +16,7 @@
 
 [The Immortal Bismuth](molecular-biophysmatics/README.md#the-immortal-bismuth) · [Multi-modal Entropy Difference](molecular-biophysmatics/MED.md)
 
-## [Super Bioware Technological Research Division](super-bioware/README.md)
+## [Super Bioware Nanotechnological Research Division](super-bioware/README.md)
 
 **Foundation for all three proposed studies** · [Multi-modal Entropy Difference (MED)](molecular-biophysmatics/MED.md)
 
@@ -25,6 +25,4 @@
 
 [Clinical collaboration for hospitals and research organisations](CLINICAL_COLLABORATION.md) · [Custom MED license](LICENSE-MED.md)
 
----
-
-**Project-wide institutional enquiries** · [LSED · MOUSLED Pristacles · SOLNIER MAP-360°](INSTITUTIONAL.md)
+**[Institutional projects](super-bioware/README.md#institutional-projects)** · LSED · MOUSLED Pristacles · Bharat Advanced Defence Solnier -MAP360°

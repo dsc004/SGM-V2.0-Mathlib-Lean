@@ -14,7 +14,7 @@ The proposed two-of-three rule asks whether changes across multiple modalities c
 
 ## Proposed studies based on MED
 
-The [Super Bioware Technological Research Division](../super-bioware/README.md) proposes three applications of this framework.
+The [Super Bioware Nanotechnological Research Division](../super-bioware/README.md) proposes three applications of this framework.
 
 - [The Interval Between Beats](../super-bioware/README.md#the-interval-between-beats) · Cardiac timing and pulse waveforms
 - [The Shape of a Murmur](../super-bioware/README.md#the-shape-of-a-murmur) · Heart sounds and clinical education
