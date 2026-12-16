@@ -53,3 +53,5 @@ Hospitals, medical colleges, research organisations and professional bodies are 
 ---
 
 [TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md) · [Related work on multimodal measurements](../molecular-biophysmatics/MED.md)
+
+[Separate institutional collaboration protocol for LSED, MOUSLED Pristacles and SOLNIER MAP-360°](../INSTITUTIONAL.md)

@@ -1,0 +1,38 @@
+**[TESSERACT DEV MODEL GEN-4D PROJECT](RESEARCH.md)**  
+*The Laws of Reality*
+
+**[PHYSMATICS](physmatics/README.md)** · [Cosmostellar](cosmostellar/README.md) · [Molecular Biophysmatics & Nanotechnology](molecular-biophysmatics/README.md) · [Super Bioware](super-bioware/README.md)
+
+---
+
+# Institutional collaboration
+
+**Dr. Dhaval S. Chaudhari · TESSERACT DEV MODEL GEN-4D PROJECT**
+
+Eligible research institutions, including authorised defence-affiliated organisations, are welcome to express non-confidential interest in the following projects.
+
+## Public project names
+
+- **LSED** — Listening Sonar Emitting Diode
+- **MOUSLED Pristacles** — Mono Optic Ultrasonar LED
+- **SOLNIER MAP-360°** — Soldier + Sonar
+
+Only the names and collaboration policy are public here. No institutional affiliation, endorsement, procurement commitment or partnership is implied.
+
+## First-qualified-acceptance policy
+
+Non-confidential proposals may be considered in parallel. Priority depends on formal interest, scientific capability, facilities, funding, security compliance, protection of confidential information and intellectual property, and mutually acceptable written terms.
+
+Acknowledgement and review confer no priority or exclusivity. Separate collaborations may proceed in distinct fields. Any agreed rights, scope and exclusivity must be recorded in signed agreements.
+
+## Confidentiality and permissions
+
+Initial enquiries should identify only the institution, its public contact page and the project name. Keep technical details, unpublished materials and sensitive information out of public issues, comments and attachments.
+
+Any subsequent confidential exchange requires prior authorisation, applicable clearances, an appropriate written confidentiality agreement and an approved institutional channel. The project records the recipient, issue date, version, disclosure class and SHA-256 digest of each authorised copy.
+
+Background intellectual property remains with its respective owners. Any new contributions, licensing arrangements and permissions for use in other fields must be documented separately. The MED clinical research license does not extend to these projects.
+
+Copyright © 2026 Dr. Dhaval S. Chaudhari. All rights reserved in the original text.
+
+[Project directory](RESEARCH.md)

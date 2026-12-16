@@ -24,3 +24,7 @@
 
 
 [Clinical collaboration for hospitals and research organisations](CLINICAL_COLLABORATION.md) · [Custom MED license](LICENSE-MED.md)
+
+---
+
+**Project-wide institutional enquiries** · [LSED · MOUSLED Pristacles · SOLNIER MAP-360°](INSTITUTIONAL.md)
