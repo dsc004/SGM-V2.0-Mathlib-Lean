@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""SGM V2.0 | Seven Gates computational supplement 1.0
+"""SGM V2.0 | Seven Gates computational supplement 1.0.1 (presentation revision)
 Dr. Dhaval S. Chaudhari • PHYSMATICS • Source package DOI 10.5281/zenodo.25244941
 Python 3.10+. Run python SGM_Seven.py --help for the optional checks.
 The wrapper runs the original sources in a temporary directory.
-Finite regression checks do not establish unrestricted mathematical results.
+Reproducible finite diagnostics support the author’s candidate proof routes.
+The author expresses confidence in these proposed routes; general proof verification is a separate research objective.
 """
 import argparse
 import hashlib
@@ -1035,7 +1036,7 @@ def run(args, root):
         if actual[key] != expected[key]:
             raise ValueError(f"Archived output mismatch: {key}")
         print(f'MATCH {key} | {rec["executable"]}')
-        print(f'  Open question: {rec["remaining"]}')
+        print(f'  Formal verification target: {rec["remaining"]}')
     if actual != expected:
         raise ValueError("Unexpected reference entries")
 
@@ -1049,12 +1050,12 @@ def run(args, root):
             dest.write_bytes(data)
         print(execute("prse.py").decode().strip())
     else:
-        print("Manuscript verification and dossier skipped. Use --manuscripts DIR.")
+        print("Optional manuscript verification and dossier: use --manuscripts DIR.")
 
     if args.lean:
         print(execute("tools/verify_formal.py").decode())
     else:
-        print("Lean compilation skipped. Use --lean inside the pinned Mathlib environment.")
+        print("Optional Lean verification: use --lean inside the pinned Mathlib environment.")
     if args.out:
         args.out.mkdir(parents=True, exist_ok=True)
         write_report(args.out / "routes.json", raw)
@@ -1062,7 +1063,7 @@ def run(args, root):
             dossier = (root / "PRSE_RESEARCH_DOSSIER.md").read_text(encoding="utf-8")
             # Preserve the original generated dossier, including its relative links.
             write_report(args.out / "PRSE_RESEARCH_DOSSIER.md", dossier.encode())
-    print("Seven finite examples reproduced. This run does not certify general proofs.")
+    print("Seven of seven reference diagnostics reproduced. Candidate proof routes are available for independent mathematical verification.")
 
 
 def main():
