@@ -83,10 +83,10 @@ Supplement SHA-256
 Proposed DAVS-MPS routes: Riemann Hypothesis, Birch and Swinnerton-Dyer, Yang–Mills, Navier–Stokes, P vs NP, Hodge, and an alternative investigation of the established Poincaré theorem.
 The Lean files contain scoped mathematical lemmas, not complete proofs of the seven problems. Remaining unrestricted proof obligations are open.
 National Defence Technologies Python modules are excluded for author confidentiality. No specific Ministry order or legal classification is asserted.
-This public repository contains an independent Mathlib review project. The four files in `formal/` match the saved SGM V2.0 review archive byte for byte. The seven SGM review manuscripts are in [manuscripts](manuscripts/INDEX.md). The [single-file Python supplement](SGM_Seven.py) runs the checks for all seven manuscripts. The workbook companion is available under `workbooks/` and `source_data/`. No public license has been granted.
+This public repository contains an independent Mathlib review project. The four files in `formal/` match the saved SGM V2.0 review archive byte for byte. The seven SGM review manuscripts are in [manuscripts](manuscripts/INDEX.md). The [single-file Python supplement](SGM_Seven.py) runs the checks for all seven manuscripts. The workbook companion is available under `workbooks/` and `source_data/`. No public software license has been granted. The [custom MED license](LICENSE-MED.md) applies only to the specified clinical research materials.
 The original `v2.0.0-rc.1` release predates this manuscript upload. Use the links above for the DOCX files.
 Lean version 4.19.0; Mathlib revision c44e0c8ee63ca166450922a373c7409c5d26b00b.
 
 ---
 
-[Cross-references to other divisions](RESEARCH.md)
+[MED-based studies and clinical collaboration](CLINICAL_COLLABORATION.md) · [Cross-references to other divisions](RESEARCH.md)

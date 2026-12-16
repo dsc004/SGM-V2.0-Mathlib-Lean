@@ -18,4 +18,9 @@
 
 ## [Super Bioware Technological Research Division](super-bioware/README.md)
 
+**Foundation for all three proposed studies** · [Multi-modal Entropy Difference (MED)](molecular-biophysmatics/MED.md)
+
 [The Interval Between Beats](super-bioware/README.md#the-interval-between-beats) · [The Shape of a Murmur](super-bioware/README.md#the-shape-of-a-murmur) · [The Distance Between Intention and Movement](super-bioware/README.md#the-distance-between-intention-and-movement)
+
+
+[Clinical collaboration for hospitals and research organisations](CLINICAL_COLLABORATION.md) · [Custom MED license](LICENSE-MED.md)

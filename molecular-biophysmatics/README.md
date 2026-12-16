@@ -29,6 +29,8 @@ Could small changes across several clinical measurements reveal a pattern before
 
 [Medical Version 1.3 on Zenodo](https://zenodo.org/records/24939312)
 
+[Three proposed studies based on MED](../super-bioware/README.md#proposed-studies) · [Clinical studies, trials and institutional collaboration](../CLINICAL_COLLABORATION.md)
+
 ---
 
 [TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md) · [PHYSMATICS · SGM](../README.md) · [Cosmostellar Research and Development Division](../cosmostellar/README.md)
