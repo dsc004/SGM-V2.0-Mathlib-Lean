@@ -1073,10 +1073,17 @@ def main():
     parser.add_argument("--out", type=Path, help="Save JSON and optional dossier without overwriting files")
     parser.add_argument("--lean", action="store_true",
                         help="Also run the archived verifier with Lean 4.19.0 and Mathlib on LEAN_PATH")
+    parser.add_argument("--rh-audit", action="store_true",
+                        help="Run the additive finite RH audit (NumPy and SciPy required)")
     args = parser.parse_args()
     try:
         with tempfile.TemporaryDirectory(prefix="sgm-seven-") as work:
             run(args, Path(work))
+        if args.rh_audit:
+            command = [sys.executable, "-I", str(Path(__file__).resolve().with_name("SGM_RH_Audit.py"))]
+            if args.out:
+                command.extend(["--out", str(args.out / "rh_audit.json")])
+            subprocess.run(command, check=True)
     except (OSError, ValueError, subprocess.CalledProcessError) as err:
         if isinstance(err, subprocess.CalledProcessError) and err.stdout:
             print(err.stdout.decode(errors="replace"), file=sys.stderr)
