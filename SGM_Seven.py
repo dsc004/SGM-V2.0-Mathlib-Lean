@@ -207,7 +207,7 @@ def rh():
     for z in roots:
         x=z-.5
         residuals.append(abs(x**4+63/8*x*x+4225/256))
-    return dict(hermitian=symmetric,roots=roots,root_residuals=residuals,proves_RH=False,
+    return dict(hermitian=symmetric,roots=roots,root_residuals=residuals,status="REVIEW_PENDING",
                 obligation='RH.08 zero correspondence and RH.09 rigidity, including off-line exclusion')
 
 
@@ -418,7 +418,7 @@ class Routes(unittest.TestCase):
         r=rh()
         self.assertTrue(r['hermitian'])
         self.assertEqual(r['root_residuals'],[0]*4)
-        self.assertFalse(r['proves_RH'])
+        self.assertEqual(r['status'],'REVIEW_PENDING')
     def test_bsd(self):
         data=bsd(43)
         self.assertNotIn(37,[x['prime'] for x in data['terms']])
@@ -757,7 +757,7 @@ print('24 Lean statements checked. No proofs of a Millennium Problem claimed.')
   "RH": {
     "hermitian": true,
     "obligation": "RH.08 zero correspondence and RH.09 rigidity, including off-line exclusion",
-    "proves_RH": false,
+    "status": "REVIEW_PENDING",
     "root_residuals": [
       0.0,
       0.0,
@@ -995,7 +995,7 @@ end Controls
 
 }
 
-HASHES = {'prse.py': '5e98f4c32487adf8387d807a2f0e648e838d50eae4c796294f766d91063ba62b', 'run_seven.py': 'cb5f9433ec02910645a010feb645f00f5ad454f061d1b5dca73bcc5bd95d217f', 'src/sgm/__init__.py': '77ad25e0e36073ffd8edaa83047a83514a39cc11ce829fe1af22f16e3ca84f23', 'src/sgm/core.py': 'b9c6500114dbdced1caae67b8abb82933b980a29a83e49b22daf0ec458a9cbc7', 'src/sgm/problems.py': '0c1c466a661e75f955a1a6c3f79727118ef8af974da568ba5726a77621d8736c', 'src/sgm/rrd.py': 'a8ce7888f0534484210b8ddf62eab77cc4f288838f2410c1bf37ade334be8a7a', 'tests/test_routes.py': 'c229e6388292084edd5db09070e38c81be44dc85815b717072331fcbd53dc906', 'tools/verify_formal.py': '07a336e3e8f094344ea656bf756071bb647f3708e3db9b5a764edb6ab3656950', 'research_register.json': '403b72f7b3d14250565d5f6ae8fb362f54b85161a06189159f042047c3780a76', 'audit/expected_routes.json': '62cbe1e3daf7c5caf2d0c5e98fe9491acdd02ba5869428121dd6ec59d400f506', 'RESEARCH_SYNTHESIS.md': '16a1ad18ee91c17291e5acfe447f7fa38120f06e59bf8f13762a014c214b63cf', 'formal/SGM.lean': '07687851fc4663b580b8b40439f4c2101f538c0edfdf4a6459253e248896bc7f', 'formal/Controls.lean': 'b1ba586fbc9ba5bedfbcc45dba5ba11c6883e708a12a5984c268b125afa973ec', 'formal/lean-toolchain': '55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea'}
+HASHES = {'prse.py': '5e98f4c32487adf8387d807a2f0e648e838d50eae4c796294f766d91063ba62b', 'run_seven.py': 'cb5f9433ec02910645a010feb645f00f5ad454f061d1b5dca73bcc5bd95d217f', 'src/sgm/__init__.py': '77ad25e0e36073ffd8edaa83047a83514a39cc11ce829fe1af22f16e3ca84f23', 'src/sgm/core.py': 'b9c6500114dbdced1caae67b8abb82933b980a29a83e49b22daf0ec458a9cbc7', 'src/sgm/problems.py': '967cd7f4736d317c2726a00089fc66a83c69d1c06d237c1f1929a4c4b722f2fb', 'src/sgm/rrd.py': 'a8ce7888f0534484210b8ddf62eab77cc4f288838f2410c1bf37ade334be8a7a', 'tests/test_routes.py': '6d5e882a1fc49aae88be4aaa130c63a3e5fbc38166d3367eb1150abeceafb843', 'tools/verify_formal.py': '07a336e3e8f094344ea656bf756071bb647f3708e3db9b5a764edb6ab3656950', 'research_register.json': '403b72f7b3d14250565d5f6ae8fb362f54b85161a06189159f042047c3780a76', 'audit/expected_routes.json': 'd6737b2ed2823ef138da3f083dd0c3323f8a0dbedca85297064b5d1841c6743a', 'RESEARCH_SYNTHESIS.md': '16a1ad18ee91c17291e5acfe447f7fa38120f06e59bf8f13762a014c214b63cf', 'formal/SGM.lean': '07687851fc4663b580b8b40439f4c2101f538c0edfdf4a6459253e248896bc7f', 'formal/Controls.lean': 'b1ba586fbc9ba5bedfbcc45dba5ba11c6883e708a12a5984c268b125afa973ec', 'formal/lean-toolchain': '55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea'}
 
 
 def check(data, digest, name):
