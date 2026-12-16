@@ -7,6 +7,10 @@ from pathlib import Path
 
 
 def main():
+    # New calculation inputs enter the additive full-throttle coordinator.
+    if any(a == '--problem' or a.startswith('--problem=') for a in sys.argv[1:]):
+        command = [sys.executable, '-I', str(Path(__file__).resolve().with_name('SGM_FullThrottle.py')), *sys.argv[1:]]
+        raise SystemExit(subprocess.run(command).returncode)
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--manuscripts',type=Path,required=True)
     p.add_argument('--out',type=Path,required=True)
