@@ -51,3 +51,5 @@ Each star near Sagittarius A* carries a record of the gravity it has experienced
 ---
 
 [TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md) · [PHYSMATICS · SGM](../README.md) · [Manuscripts](../manuscripts/INDEX.md) · [DOI register](../REFERENCES.md)
+
+**Research rights:** [PHYSMATICS Research and Academic Evaluation License](../LICENSE-RESEARCH.md) applies to public original non-Millennium, non-defence research descriptions. Existing permissions and separate confidential collaboration terms remain unchanged.
