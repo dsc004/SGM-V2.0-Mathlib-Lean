@@ -4,7 +4,9 @@
 
 ## [PHYSMATICS Research and Development Division](physmatics/README.md)
 
-[Physmatoscopeia](physmatics/README.md#physmatoscopeia) · [GEN-2](physmatics/README.md#gen-2) · [GEN-3](physmatics/README.md#gen-3) · [CUMS · GEN-4D](physmatics/README.md#gen-4d)
+[Physmatoscopeia](physmatics/README.md#physmatoscopeia) · [1st GEN DAVS](physmatics/DERIVATIONS.md#required-derivation-record) · [2nd GEN DAVS](physmatics/README.md#gen-2) · [3rd GEN DAVS](physmatics/README.md#gen-3) · [CUMS-GEN 4D](physmatics/README.md#gen-4d)
+
+[Seven-question derivations](physmatics/DERIVATIONS.md) · [RRDF priority register](physmatics/DERIVATIONS.md#rrdf-priority-register)
 
 [The 7 Questions of the Galaxy](README.md) · [Manuscripts](manuscripts/INDEX.md) · [Computational supplement](SGM_Seven.py) · [Workbooks](workbooks/INDEX.md)
 
