@@ -58,3 +58,5 @@ Background intellectual property remains with its respective owners. Any new con
 Copyright © 2026 Dr. Dhaval S. Chaudhari. All rights reserved in the original text.
 
 [Project directory](RESEARCH.md)
+
+**Research rights:** [PHYSMATICS Research and Academic Evaluation License](LICENSE-RESEARCH.md) applies to public original non-Millennium, non-defence research descriptions. Existing permissions and separate confidential collaboration terms remain unchanged.
