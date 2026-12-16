@@ -26,6 +26,8 @@ Surat, Gujarat, India – 395010
 
 **PREPRINT - NOT PEER-REVIEWED - FOR INDEPENDENT VERIFICATION ONLY**
 
+[Physmatoscopeia · Seven-question derivation register](physmatics/DERIVATIONS.md) · [RRDF priority register](physmatics/DERIVATIONS.md#rrdf-priority-register)
+
 ## Purpose of submission
 
 SGM V2.0 is prepared for independent mathematical examination, computational reproducibility, formal verification and critical evaluation of the author's proposed solutions to all seven Millennium Problems, including an alternative mathematical approach to the established Poincaré theorem.
