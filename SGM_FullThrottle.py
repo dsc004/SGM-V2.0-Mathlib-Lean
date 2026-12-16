@@ -113,11 +113,11 @@ def execute(problem,out,manifest,atlas=None,atlas_hash=None,variable='x'):
                 else: step(named+' diagnostics','EXECUTION_ERROR','Inspect diagnostics.log; no mathematical result inferred.')
             step('Unresolved route','OPEN','Retain original target; no change of question to obtain a pass.',result)
     step('Human reproduction','REVIEW_PENDING','HP-01 requires independent paper reproduction; not a computational failure.')
-    report={'mainframe':'SGM V2.0','bridge':'1.0.1','input':problem,'steps':steps,'result':result,'status':'REVIEW_PENDING','source_sha256':{p.name:sha(p) for p in [Path(__file__),ROOT/'SGM_Universal.py',ROOT/'SGM_Seven.py',ROOT/'SGM_RH_Audit.py']}}
+    report={'mainframe':'SGM V2.0','bridge':'1.0.1','input':problem,'steps':steps,'result':result,'status':'REVIEW_PENDING','msc_reference_notice':rr.MSC_REFERENCE_NOTICE,'source_sha256':{p.name:sha(p) for p in [Path(__file__),ROOT/'SGM_Universal.py',ROOT/'SGM_Seven.py',ROOT/'SGM_RH_Audit.py']}}
     write(out/'integration.json',report)
     trace='\n\n'.join(f"{x['step']}. {x['name']} [{x['status']}]\n{x['reason']}\n"+(json.dumps(x['evidence'],ensure_ascii=False) if x['evidence'] is not None else '') for x in steps if x['name'] not in ('Memory trigger','MSC navigation'))
     # Keep local memory retrieval private; no source contents copied into public drafts.
-    header=BANNER+'\n\n'; question='Theorem / calculation target: '+problem+'\n\n'
+    header=BANNER+'\n\n'+(rr.MSC_REFERENCE_NOTICE+'\n\n' if atlas else ''); question='Theorem / calculation target: '+problem+'\n\n'
     (out/'01_Research_Paper.md').write_text(header+question+'Proof / derivation record\n\n'+trace+'\n\nStatus: REVIEW_PENDING\n',encoding='utf-8')
     (out/'03_Pen_Paper_Protocol.md').write_text(header+question+'HP-01: reproduce each exact transformation and its stated domain.\n\n'+trace+'\n\nStatus: REVIEW_PENDING\n',encoding='utf-8')
     proof={'record_id':'SGM-'+sha(out/'integration.json')[:16],'revision':'1','title':'SGM calculation record','question':problem,'solution':trace,'verification':json.dumps(result,ensure_ascii=False),'ai_assistance':'Deterministic local calculation routes; generated record, not independent theorem certification.','owner_authorized_export':False}
