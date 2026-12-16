@@ -14,7 +14,9 @@
 
 ### Proposed Proofs and Mathematical Resolution Pathways for All Seven Millennium Problems
 
-**SGM V2.0 | DAVS-MPS**
+**SGM V2.0 | DAVS-MPS | 2.0.0-rc.1 (release candidate)**
+
+[Version and release register](VERSIONING.md) · Historical component versions and dependency pins are distinct from the public review version.
 
 Dr. Dhaval S. Chaudhari, M.B.B.S., M.D. (Medicine)
 I.C.U. and Critical Care Consultant
@@ -86,7 +88,7 @@ Proposed DAVS-MPS routes: Riemann Hypothesis, Birch and Swinnerton-Dyer, Yang–
 The Lean files contain scoped mathematical lemmas, not complete proofs of the seven problems. Remaining unrestricted proof obligations are open.
 Confidential research materials are excluded from this repository.
 This public repository contains an independent Mathlib review project. The four files in `formal/` match the saved SGM V2.0 review archive byte for byte. The seven SGM review manuscripts are in [manuscripts](manuscripts/INDEX.md). The [single-file Python supplement](SGM_Seven.py) runs the checks for all seven manuscripts. The workbook companion is available under `workbooks/` and `source_data/`. No public software license has been granted. The [custom MED license](LICENSE-MED.md) retains its specific clinical grant. The [project-wide research license](LICENSE-RESEARCH.md) extends the academic evaluation model to public non-Millennium research materials; the seven Millennium Problem papers and SGM materials retain their existing terms. Defence-related research remains excluded.
-The original `v2.0.0-rc.1` release predates this manuscript upload. Use the links above for the DOCX files.
+The original `v2.0.0-rc.1` release predates this manuscript upload. Use the links above for the DOCX files. The tagged release is a release candidate, not a certified final release; the current GitHub release-object status requires confirmation. The main branch contains subsequent documentation and supplements. See [version reconciliation](VERSIONING.md).
 Lean version 4.19.0; Mathlib revision c44e0c8ee63ca166450922a373c7409c5d26b00b.
 
 ---
