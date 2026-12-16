@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
 """SGM V2.0 additive calculation entry: bounded exact routes and HP-01 export."""
-import argparse, ast, hashlib, itertools, json, re, subprocess, sys
+import argparse, ast, hashlib, itertools, json, re, subprocess, sys, uuid
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))  # local verified deployment, including Python -I
 import SGM_Universal as rr
 BANNER = 'PREPRINT, NOT PEER-REVIEWED, FOR INDEPENDENT VERIFICATION ONLY'
+NAMED = {'rh':'RH','riemann hypothesis':'RH','riemann hypothesis theorem':'RH',
+         'bsd':'BSD','birch and swinnerton-dyer conjecture':'BSD','yang-mills':'YM','yang-mills mass gap':'YM',
+         'navier-stokes':'NS','navier-stokes equations':'NS','p vs np':'P_NP','p versus np':'P_NP',
+         'hodge':'Hodge','hodge conjecture':'Hodge','poincare':'Poincare','poincare conjecture':'Poincare',
+         'poincaré conjecture':'Poincare'}
 
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 def write(p, obj): p.write_text(json.dumps(obj, ensure_ascii=False, indent=2, sort_keys=True)+'\n', encoding='utf-8')
@@ -84,7 +89,7 @@ def execute(problem,out,manifest,atlas=None,atlas_hash=None,variable='x'):
     if atlas:
         rows,meta=rr.load_atlas(atlas,atlas_hash); step('MSC navigation','PASS','Scan supplied atlas; matching is lexical, not proof.',{'atlas':meta,'navigation':rr.navigate(rows,problem,'')})
     else: step('MSC navigation','NOT_SUPPLIED','Full atlas not supplied; continue local verification.')
-    primary=rr.verify(problem,variable); state=primary['result']
+    named=NAMED.get(problem.strip().casefold()); primary={'result':'ROUTE_ONLY','reason':'named research target; use dedicated diagnostics'} if named else rr.verify(problem,variable); state=primary['result']
     step('RR-02 primary', 'PASS' if state=='EXACT_IDENTITY' else 'COUNTEREXAMPLE' if state=='NOT_AN_IDENTITY' else 'ALTERNATE_ROUTE', 'Coefficient expansion and independent exact point checks when applicable.',primary)
     result=primary
     if state in ('EXACT_IDENTITY','NOT_AN_IDENTITY'):
@@ -93,17 +98,19 @@ def execute(problem,out,manifest,atlas=None,atlas_hash=None,variable='x'):
         step('Independent exact point check','PASS','Degree bound d: d+1 distinct exact points confirm the identity verdict.',{'degree_bound':primary['degree_bound'],'residuals':primary['point_residuals_at_0_through_d']})
     if state=='ROUTE_ONLY':
         try:
-            result=rational_route(problem); state=result['result']; step('Exact rational alternate','COUNTEREXAMPLE' if state=='NOT_AN_IDENTITY' else 'PASS','Preserve both sides and original denominator restrictions.',result)
+            if named: raise ValueError('named research target requires its dedicated module')
+            result=rational_route(problem); state=result['result']; step('Exact rational alternate',('COUNTEREXAMPLE' if 'counterexample' in result else 'NONIDENTITY') if state=='NOT_AN_IDENTITY' else 'PASS','Preserve both sides and original denominator restrictions.',result)
         except ZeroDivisionError as e:
             result={'result':'DOMAIN_ERROR','reason':str(e)}; step('Original domain','DOMAIN_ERROR',str(e),result)
         except (ValueError,SyntaxError,ImportError,RecursionError) as e:
             step('Exact rational alternate','ALTERNATE_ROUTE',str(e)); result={'result':'OPEN','reason':'No applicable exact algebra verifier'}
-            if problem.strip().casefold() in ('rh','riemann hypothesis','riemann hypothesis theorem'):
-                cmd=[sys.executable,'-I',str(ROOT/'SGM_Seven.py'),'--out',str(out/'diagnostics'),'--rh-audit']
+            if named:
+                cmd=[sys.executable,'-I',str(ROOT/'SGM_Seven.py'),'--out',str(out/'diagnostics')]
+                if named=='RH': cmd.append('--rh-audit')
                 r=subprocess.run(cmd,capture_output=True,text=True,timeout=180); (out/'diagnostics.log').write_text(r.stdout+'\n'+r.stderr,encoding='utf-8')
                 if r.returncode==0:
-                    raw=json.loads((out/'diagnostics/routes.json').read_text())['RH']; step('RH finite diagnostics','PASS','Reproduce finite controls; listed roots are synthetic off-line controls, not zeta zeros. Not a universal implication.',raw); result={'result':'OPEN','remaining':raw['obligation']}
-                else: step('RH diagnostics','EXECUTION_ERROR','Inspect diagnostics.log; no mathematical result inferred.')
+                    raw=json.loads((out/'diagnostics/routes.json').read_text())[named]; step(named+' finite diagnostics','PASS','Reproduce scoped finite controls. RH listed roots are synthetic off-line controls, not zeta zeros. No universal implication is inferred.',raw); result={'result':'OPEN','remaining':raw.get('obligation','problem-specific unrestricted implication')}
+                else: step(named+' diagnostics','EXECUTION_ERROR','Inspect diagnostics.log; no mathematical result inferred.')
             step('Unresolved route','OPEN','Retain original target; no change of question to obtain a pass.',result)
     step('Human reproduction','REVIEW_PENDING','HP-01 requires independent paper reproduction; not a computational failure.')
     report={'mainframe':'SGM V2.0','bridge':'1.0.1','input':problem,'steps':steps,'result':result,'status':'REVIEW_PENDING','source_sha256':{p.name:sha(p) for p in [Path(__file__),ROOT/'SGM_Universal.py',ROOT/'SGM_Seven.py',ROOT/'SGM_RH_Audit.py']}}
@@ -120,8 +127,8 @@ def execute(problem,out,manifest,atlas=None,atlas_hash=None,variable='x'):
     return report
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__); p.add_argument('--problem',required=True); p.add_argument('--out',type=Path,required=True); p.add_argument('--memory',type=Path,default=ROOT/'SGM_MEMORY_MANIFEST.json'); p.add_argument('--atlas',type=Path); p.add_argument('--atlas-sha256'); p.add_argument('--variable',default='x'); a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__); p.add_argument('--problem',required=True); p.add_argument('--out',type=Path); p.add_argument('--memory',type=Path,default=ROOT/'SGM_MEMORY_MANIFEST.json'); p.add_argument('--atlas',type=Path); p.add_argument('--atlas-sha256'); p.add_argument('--variable',default='x'); a=p.parse_args()
     if bool(a.atlas)!=bool(a.atlas_sha256): p.error('atlas and independently retained digest required together')
-    execute(a.problem,a.out,a.memory,a.atlas,a.atlas_sha256,a.variable)
+    execute(a.problem,a.out or Path.cwd()/'SGM_runs'/uuid.uuid4().hex,a.memory,a.atlas,a.atlas_sha256,a.variable)
 
 if __name__=='__main__': main()
