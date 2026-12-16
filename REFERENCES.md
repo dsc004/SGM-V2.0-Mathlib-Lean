@@ -27,7 +27,7 @@ The following entries connect the seven research tracks to the author's earlier 
 
 - TESSERACT DEV-MODEL PROJECT: [10.5281/zenodo.24648772](https://doi.org/10.5281/zenodo.24648772), parent research programme.
 - DAVS Master Handbook: [10.5281/zenodo.24935184](https://doi.org/10.5281/zenodo.24935184), foundational reference.
-- SGM V2.0: 10.5281/zenodo.25244941, author reports uploading software to the existing reserved draft on 16 December 2026. Publication and exact uploaded file identity remain unverified. Not yet treated as a published reference.
+- SGM V2.0 release candidate 2.0.0-rc.1: [10.5281/zenodo.25244941](https://doi.org/10.5281/zenodo.25244941). Author reports publication on 16 December 2026; independent public DOI resolution, actual version metadata and uploaded file identity remain unverified. See [version register](VERSIONING.md).
 
 [Prepared Zenodo metadata handoff](deposit/ZENODO_HANDOFF.md).
 
