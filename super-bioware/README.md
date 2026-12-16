@@ -77,3 +77,5 @@ Hospitals, medical colleges, research organisations and professional bodies are 
 [TESSERACT DEV MODEL GEN-4D PROJECT](../RESEARCH.md) · [Related work on multimodal measurements](../molecular-biophysmatics/MED.md)
 
 
+
+**Research rights:** [PHYSMATICS Research and Academic Evaluation License](../LICENSE-RESEARCH.md) applies to public original non-Millennium, non-defence research descriptions. Existing permissions and separate confidential collaboration terms remain unchanged.
