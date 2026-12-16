@@ -9,6 +9,8 @@ from fractions import Fraction as Q
 from pathlib import Path
 from collections import Counter
 
+MSC_REFERENCE_NOTICE = "MSC2020 (Mathematics Subject Classification 2020), jointly published by Mathematical Reviews and zbMATH, is used solely as an external scholarly reference for locating mathematical subjects and supporting problem solving. SGM and PHYSMATICS claim no authorship, ownership or endorsement of MSC2020. The original source, attribution and applicable CC BY-NC-SA licence are to be respected and maintained; this software does not alter the source dataset. Reference use does not waive licence conditions or grant commercial rights to the dataset. Original DAVS-MPS methods are separate. Source: https://msc2020.org/"
+
 EXPECTED = {2:63,3:529,5:6022}
 MAX_DEGREE=64
 MAX_NODES=128
@@ -50,7 +52,7 @@ def load_atlas(path, expected_hash=None, partial=False):
         for k in rows:
             if len(k)>2 and k[:2] not in rows: raise ValueError('missing parent '+k)
             if len(k)==5 and k[2]!='-' and k[:3] not in rows: raise ValueError('missing parent '+k)
-    return rows, {'sha256':h,'counts':{str(k):v for k,v in counts.items()},'coverage_count_match':counts==EXPECTED,'expected_sha256_checked':bool(expected_hash),'source_authentication':'external source provenance must be retained separately'}
+    return rows, {'sha256':h,'counts':{str(k):v for k,v in counts.items()},'coverage_count_match':counts==EXPECTED,'expected_sha256_checked':bool(expected_hash),'source_authentication':'external source provenance must be retained separately','reference_notice':MSC_REFERENCE_NOTICE}
 
 def tokens(s): return set(re.findall(r'[a-z0-9]+',s.lower().replace('ζ',' zeta ').replace('π',' pi ')))
 def navigate(rows, problem, context, limit=8):
