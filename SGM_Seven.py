@@ -1067,6 +1067,10 @@ def run(args, root):
 
 
 def main():
+    # New calculation inputs enter the additive full-throttle coordinator.
+    if any(a == '--problem' or a.startswith('--problem=') for a in sys.argv[1:]):
+        command = [sys.executable, '-I', str(Path(__file__).resolve().with_name('SGM_FullThrottle.py')), *sys.argv[1:]]
+        raise SystemExit(subprocess.run(command).returncode)
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manuscripts", type=Path,
                         help="Folder containing all seven original DOCX files for PRSE")
