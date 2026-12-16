@@ -13,9 +13,9 @@
 
 A reassuring reading can hide a change. Physmatoscopeia asks three questions of every calculation. What stayed in balance? What changed direction? What disappeared when the units cancelled?
 
-Within PHYSMATICS, Physmatoscopeia sets the method of review. The three parts below share a single [workbook](../workbooks/INDEX.md#sgm-physmatoscopeia). The clinical titles are guides to the mathematics.
+Within PHYSMATICS, Physmatoscopeia sets the method of review. The three examination parts below share a single [workbook](../workbooks/INDEX.md#sgm-physmatoscopeia). The clinical titles are guides to the mathematics.
 
-[GEN-2](#gen-2) · [GEN-3](#gen-3) · [CUMS · GEN-4D](#gen-4d) · [Dean’s Rounds](#deans-rounds)
+[1st GEN DAVS](DERIVATIONS.md#required-derivation-record) · [2nd GEN DAVS](#gen-2) · [3rd GEN DAVS](#gen-3) · [CUMS-GEN 4D](#gen-4d) · [Dean’s Rounds](#deans-rounds)
 
 ## GEN-2
 
@@ -55,6 +55,12 @@ Consider two dimensionless readings, 7 and 5, taken about a fixed centre. Now ex
 3. **Critical Unit Monitoring.** Suppose both readings came from lengths divided by the same reference length. The units cancel, but that reference enters the area twice. The dimensional check alone cannot reveal the reversal or establish that the measurements are independent.
 
 This teaching example adds the perpendicular directions and shared length reference explicitly. Neither follows from the pair alone.
+
+## Derivations of the Seven Questions
+
+[Complete source manuscript index and derivation register](DERIVATIONS.md) · [RRDF priority register](DERIVATIONS.md#rrdf-priority-register)
+
+Physmatoscopeia is the central home for the derivation records of each question. Original equation numbering, historical versions and manuscript links are retained. RRDF (Ramanujan–Riemann–DAVS–Grassmann), F-Grassmann, and the original RRD-01 receive dedicated source-linked examination. The register currently contains an RRDF mathematical expansion and seven source routes; complete per-equation extraction is pending.
 
 ## Research and teaching materials
 
