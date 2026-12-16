@@ -16,6 +16,31 @@ Dr. Dhaval S. Chaudhari, M.B.B.S., M.D. (Medicine) · Independent Researcher
 
 The author expresses confidence in the proposed DAVS-MPS proof pathways. The mathematical record distinguishes established lemmas, reproducible diagnostics and the remaining formal verification targets.
 
+## Route Registry · RR-01
+
+[**SGM_Route.py**](SGM_Route.py) is an append to SGM V2.0. It provides local structural route selection using a separately supplied research catalog. It records each candidate's source, differing features and specific verification target. The catalog and private research records are not bundled with this append.
+
+```sh
+python -I SGM_Route.py self-test
+python -I SGM_Route.py check-core
+```
+
+For local navigation, provide a JSON array of records with `id`, `equation_type`, `domain`, `obstruction`, `unique_step`, `verification_target` and `source` (nonempty strings). Select a route with:
+
+```sh
+python -I SGM_Route.py route --catalog local_catalog.json --equation-type "integer linear forms" --domain "analytic number theory" --obstruction "denominator-adjusted contraction"
+```
+
+An optional `--sha256` checks the exact catalog bytes against an independently retained digest. The distance rule is a newly specified routing heuristic (equation type 4, domain 2, obstruction 6), not a recovered historical metric or a theorem verifier.
+
+**Declaration (16 December 2026):** This append preserves the SGM V2.0 mainframe, original mathematical source files, manuscript bytes, release tag and DOI. It passed 9/9 synthetic software controls; the unchanged Seven Gates supplement passed 8/8 regression tests and reproduced 7/7 archived reference diagnostics. These are software reproduction results; mathematical verification remains scoped to the individual derivations. No full private catalog is asserted to be included.
+
+SHA-256 of the tested `SGM_Route.py`:
+
+```
+607c28925fae0e3f2a342ce41e3deb340b4a07a869b8ae419e7f525032d16ee4
+```
+
 ## Latest mathematical review
 
 [**RH.09 — Rigidity review bridge**](RH09-REVIEW.md) · [Lean source](formal/ReviewBridge.lean)
