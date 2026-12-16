@@ -11,16 +11,18 @@
 
 **Dr. Dhaval S. Chaudhari · TESSERACT DEV MODEL GEN-4D PROJECT**
 
-Eligible research institutions, including authorised defence-affiliated organisations, are welcome to express non-confidential interest in the following projects.
+Eligible research institutions, are welcome to express non-confidential interest in the following projects.
 
 ## Public project names
 
 1. **LSED** — Listening Sonar Emitting Diode
 2. **MOUSLED Pristacles** — Mono Optic Ultrasonar LED
-3. **Bharat Advanced Defence Solnier -MAP360°**  
+3. **[Bharat Advanced Defence Solnier -MAP360°](super-bioware/SOLNIER.md)**  
    (SOLDIER+ SONAR)
 
-Only the names and collaboration policy are public here. No institutional affiliation, endorsement, procurement commitment or partnership is implied.
+   **Project 3 only** · Authorised defence-affiliated institutions are welcome to submit non-confidential expressions of interest in SOLNIER. This invitation implies no government or institutional affiliation, endorsement, procurement commitment or partnership.
+
+Only the project names and collaboration terms are public. The following policy applies to all three projects.
 
 ## First-qualified-acceptance policy
 

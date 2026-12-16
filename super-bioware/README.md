@@ -15,14 +15,16 @@ What information survives the journey from a biological event to a sensor, and f
 
 1. **LSED** — Listening Sonar Emitting Diode
 2. **MOUSLED Pristacles** — Mono Optic Ultrasonar LED
-3. **Bharat Advanced Defence Solnier -MAP360°**  
+3. **[Bharat Advanced Defence Solnier -MAP360°](SOLNIER.md)**  
    (SOLDIER+ SONAR)
+
+   **Project 3 only** · Authorised defence-affiliated institutions are welcome to submit non-confidential expressions of interest in SOLNIER. This invitation implies no government or institutional affiliation, endorsement, procurement commitment or partnership.
 
 [Institutional collaboration and confidentiality protocol](../INSTITUTIONAL.md)
 
-## Research foundation
+## Clinical research foundation
 
-All three proposed studies draw on Dr. Dhaval S. Chaudhari’s [Multi-modal Entropy Difference (MED)](../molecular-biophysmatics/MED.md) framework ([Medical Version 1.3](https://doi.org/10.5281/zenodo.24939312)). Each asks whether combining measurements adds useful information beyond a single signal. Each application requires its own reference population, prespecified analysis and independent evaluation.
+The three clinical studies below draw on Dr. Dhaval S. Chaudhari’s [Multi-modal Entropy Difference (MED)](../molecular-biophysmatics/MED.md) framework ([Medical Version 1.3](https://doi.org/10.5281/zenodo.24939312)). Each asks whether combining measurements adds useful information beyond a single signal. Each application requires its own reference population, prespecified analysis and independent evaluation.
 
 [Clinical studies, trials and institutional collaboration](../CLINICAL_COLLABORATION.md)
 
