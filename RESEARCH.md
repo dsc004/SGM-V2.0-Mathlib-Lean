@@ -4,9 +4,9 @@
 
 ## [PHYSMATICS Research and Development Division](physmatics/README.md)
 
-[Physmatoscopeia](physmatics/README.md#physmatoscopeia) · [1st GEN DAVS](physmatics/DERIVATIONS.md#required-derivation-record) · [2nd GEN DAVS](physmatics/README.md#gen-2) · [3rd GEN DAVS](physmatics/README.md#gen-3) · [CUMS-GEN 4D](physmatics/README.md#gen-4d)
+[Physmatoscopeia](physmatics/README.md#physmatoscopeia) · [1st GEN DAVS](physmatics/DERIVATIONS.md#required-derivation-record) · [2nd GEN DAVS](physmatics/README.md#gen-2) · [3rd GEN DAVS](physmatics/README.md#gen-3) · [CUMS-GEN 4D ROUTE](physmatics/CUMS-ROUTE.md)
 
-[Seven-question derivations](physmatics/DERIVATIONS.md) · [RRDF priority register](physmatics/DERIVATIONS.md#rrdf-priority-register)
+[DAVS-MPS ROUTE](physmatics/DERIVATIONS.md#davs-mps-route--research-products-and-equation-continuity) · [Seven-question derivations](physmatics/DERIVATIONS.md) · [RRDF priority register](physmatics/DERIVATIONS.md#rrdf-priority-register)
 
 [The 7 Questions of the Galaxy](README.md) · [Manuscripts](manuscripts/INDEX.md) · [Computational supplement](SGM_Seven.py) · [Workbooks](workbooks/INDEX.md)
 
@@ -25,8 +25,12 @@
 [The Interval Between Beats](super-bioware/README.md#the-interval-between-beats) · [The Shape of a Murmur](super-bioware/README.md#the-shape-of-a-murmur) · [The Distance Between Intention and Movement](super-bioware/README.md#the-distance-between-intention-and-movement)
 
 
-[Clinical collaboration for hospitals and research organisations](CLINICAL_COLLABORATION.md) · [Custom MED license](LICENSE-MED.md)
+[Clinical collaboration for hospitals and research organisations](CLINICAL_COLLABORATION.md) · [Custom MED license](LICENSE-MED.md) · [Project-wide research license](LICENSE-RESEARCH.md)
 
 **[Open civilian invitations](super-bioware/README.md#institutional-projects)** · LSED · MOUSLED Pristacles · [Rights and permissions](INSTITUTIONAL.md#civilian-collaboration-rights)
 
 **[Separate institutional invitation](super-bioware/SOLNIER.md)** · Bharat Advanced Defence Solnier -MAP360°
+
+## Research rights
+
+[PHYSMATICS Research and Academic Evaluation License](LICENSE-RESEARCH.md) applies across public original non-Millennium research materials. The seven Millennium Problem papers and SGM materials retain their existing terms; defence-related materials are excluded and retain separate institutional terms. Civilian expressions of interest remain open. Existing third-party and version-specific licenses are unaffected.
