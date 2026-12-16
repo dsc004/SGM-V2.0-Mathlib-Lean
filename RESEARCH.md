@@ -25,4 +25,6 @@
 
 [Clinical collaboration for hospitals and research organisations](CLINICAL_COLLABORATION.md) · [Custom MED license](LICENSE-MED.md)
 
-**[Institutional projects](super-bioware/README.md#institutional-projects)** · LSED · MOUSLED Pristacles · Bharat Advanced Defence Solnier -MAP360°
+**[Open civilian invitations](super-bioware/README.md#institutional-projects)** · LSED · MOUSLED Pristacles · [Rights and permissions](INSTITUTIONAL.md#civilian-collaboration-rights)
+
+**[Separate institutional invitation](super-bioware/SOLNIER.md)** · Bharat Advanced Defence Solnier -MAP360°

@@ -13,12 +13,23 @@ What information survives the journey from a biological event to a sensor, and f
 
 ## Institutional projects
 
-1. **LSED** — Listening Sonar Emitting Diode
-2. **MOUSLED Pristacles** — Mono Optic Ultrasonar LED
-3. **[Bharat Advanced Defence Solnier -MAP360°](SOLNIER.md)**  
+**Open civilian invitation · Projects 1 and 2**
+
+LSED and MOUSLED Pristacles welcome expressions of interest from individual civilians, independent researchers, students, clinicians, engineers, companies and institutions. No institutional affiliation is required. Both invitations remain open on a rolling basis.
+
+1. **LSED** — Listening Sonar Emitting Diode · [Express interest](https://github.com/dsc004/SGM-V2.0-Mathlib-Review/issues/new?title=Civilian%20enquiry%20%E2%80%94%20LSED&body=I%20am%20interested%20in%20civilian%20collaboration%20on%20LSED.)
+2. **MOUSLED Pristacles** — Mono Optic Ultrasonar LED · [Express interest](https://github.com/dsc004/SGM-V2.0-Mathlib-Review/issues/new?title=Civilian%20enquiry%20%E2%80%94%20MOUSLED%20Pristacles&body=I%20am%20interested%20in%20civilian%20collaboration%20on%20MOUSLED%20Pristacles.)
+
+GitHub issues are public. Use only the project name and a brief statement of interest. Keep personal contact details, technical proposals, patient information and unpublished material private.
+
+[Rights and permissions](../INSTITUTIONAL.md#civilian-collaboration-rights) · An enquiry grants no license or exclusivity.
+
+**Separate institutional invitation**
+
+**3. [Bharat Advanced Defence Solnier -MAP360°](SOLNIER.md)**  
    (SOLDIER+ SONAR)
 
-   **Project 3 only** · Authorised defence-affiliated institutions are welcome to submit non-confidential expressions of interest in SOLNIER. This invitation implies no government or institutional affiliation, endorsement, procurement commitment or partnership.
+**Project 3 only** · Authorised defence-affiliated institutions are welcome to submit non-confidential expressions of interest in SOLNIER. This invitation implies no government or institutional affiliation, endorsement, procurement commitment or partnership.
 
 [Institutional collaboration and confidentiality protocol](../INSTITUTIONAL.md)
 
