@@ -15,7 +15,7 @@ A reassuring reading can hide a change. Physmatoscopeia asks three questions of 
 
 Within PHYSMATICS, Physmatoscopeia sets the method of review. The three examination parts below share a single [workbook](../workbooks/INDEX.md#sgm-physmatoscopeia). The clinical titles are guides to the mathematics.
 
-[1st GEN DAVS](DERIVATIONS.md#required-derivation-record) · [2nd GEN DAVS](#gen-2) · [3rd GEN DAVS](#gen-3) · [CUMS-GEN 4D](#gen-4d) · [Dean’s Rounds](#deans-rounds)
+[1st GEN DAVS](DERIVATIONS.md#required-derivation-record) · [2nd GEN DAVS](#gen-2) · [3rd GEN DAVS](#gen-3) · [CUMS-GEN 4D ROUTE](CUMS-ROUTE.md) · [Dean’s Rounds](#deans-rounds)
 
 ## GEN-2
 
@@ -37,7 +37,7 @@ Workbook · **Part II** and **Geometry** for components, direction and oriented 
 
 ## GEN-4D
 
-**Critical Unit Monitoring System (CUMS)**  
+**Critical Unit Monitoring System (CUMS)** · [Independent CUMS-GEN 4D ROUTE](CUMS-ROUTE.md)  
 *Part III · Continuous observation*
 
 Trace each factor back to its source. Record which side of the equation supplied it, its signed power and any shared uncertainty. Compare both sides independently, then reverse the calculation. A zero residual can coexist with a missing input record.
@@ -56,6 +56,12 @@ Consider two dimensionless readings, 7 and 5, taken about a fixed centre. Now ex
 
 This teaching example adds the perpendicular directions and shared length reference explicitly. Neither follows from the pair alone.
 
+## Research routes
+
+[**DAVS-MPS ROUTE**](DERIVATIONS.md#davs-mps-route--research-products-and-equation-continuity) — Dual-State Algebraic Vector System · Mathematical Positioning System. Includes letter glossary, product references and equation continuity.
+
+[**CUMS-GEN 4D ROUTE**](CUMS-ROUTE.md) — Critical Unit Monitoring System. Includes letter glossary, bilateral ancestry, numerical monitoring and independent applications.
+
 ## Derivations of the Seven Questions
 
 [Complete source manuscript index and derivation register](DERIVATIONS.md) · [RRDF priority register](DERIVATIONS.md#rrdf-priority-register)
@@ -70,3 +76,5 @@ Physmatoscopeia is the central home for the derivation records of each question.
 - [Related application · The Pulse of the Horizon](../cosmostellar/README.md#the-pulse-of-the-horizon)
 
 [Project directory](../RESEARCH.md) · [DOI register](../REFERENCES.md)
+
+[Project-wide research license and exceptions](../LICENSE-RESEARCH.md)
