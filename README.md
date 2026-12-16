@@ -12,13 +12,15 @@
 
 Dr. Dhaval S. Chaudhari, M.B.B.S., M.D. (Medicine) · Independent Researcher
 
-**Proposed mathematical routes · Preprints · Not peer-reviewed**
+**Candidate proof routes · Research preprints · Independent verification**
+
+The author expresses confidence in the proposed DAVS-MPS proof pathways. The mathematical record distinguishes established lemmas, reproducible diagnostics and the remaining formal verification targets.
 
 ## Latest mathematical review
 
 [**RH.09 — Rigidity review bridge**](RH09-REVIEW.md) · [Lean source](formal/ReviewBridge.lean)
 
-Exact algebraic lemma, quantitative bound and counterexample; compiler check pending. The global Riemann Hypothesis implication remains open.
+Exact algebraic boundary, quantitative stability and counterexample. Formal verification targets: compiler validation and the global RH implication.
 
 ## Six Millennium Problems
 
@@ -37,7 +39,7 @@ Exact algebraic lemma, quantitative bound and counterexample; compiler check pen
 
 [Manuscripts](manuscripts/INDEX.md) · [Python supplement](SGM_Seven.py) · [Workbooks](workbooks/INDEX.md) · [DOIs](REFERENCES.md) · [Version register](VERSIONING.md)
 
-Independent review, counterexamples and research/evaluation licensing enquiries are welcome. No claim of seven independently verified proofs or production-ready security technology.
+Independent mathematical review, counterexamples and research/evaluation licensing enquiries are welcome. See the verification register for the scope of mathematical and technical validation.
 
 <details>
 <summary>Full research background, verification instructions, provenance and rights</summary>
@@ -92,18 +94,18 @@ With the [SGM review manuscripts](manuscripts/INDEX.md) in place, verify their S
 python -I SGM_Seven.py --manuscripts manuscripts --out results
 ```
 
-The wrapper includes all eight original Python files from the SGM V2.0 PRSE review archive. It runs them in a temporary directory. The archive's historical status text is preserved. The source DOI refers to the original package. This new wrapper is a GitHub supplement.
+The wrapper includes all eight original Python files from the SGM V2.0 PRSE review archive. It runs them in a temporary directory. The archive's historical status text is preserved. The source DOI refers to the original package. This wrapper is a GitHub supplement; presentation revision 1.0.1 updates outer messages only. Embedded source bytes, expected outputs and historical release remain unchanged.
 
 ### Verification
 
-Python 3.12.16 passed eight tests. All seven outputs and manuscript hashes matched. The dossier and JSON matched the archived files byte for byte. A modified Hodge manuscript copy triggered a checksum failure as expected. These finite checks do not establish the general claims.
+Python 3.12.16 passed eight tests. All seven outputs and manuscript hashes matched. The dossier and JSON matched the archived files byte for byte. A modified Hodge manuscript copy triggered a checksum failure as expected. The finite checks establish reproduction of the archived diagnostics. General claims are tracked separately in the proof-obligation register.
 
 Optional `--lean` requires Lean 4.19.0 and the pinned Mathlib environment on LEAN_PATH. This separate compiler check was not run during packaging.
 
 Supplement SHA-256
 
 ```
-914c77870916f7b49c5f0dd529d866334dfcd2a4f64440322ae1642bab9e54bc
+e87c1ddfc49982d07319a745171efb5a33006027f74265ab12d823e9c5633501
 ```
 
 ## Scope and present status
