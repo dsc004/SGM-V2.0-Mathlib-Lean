@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the Zenodo preprint when referring to this research."
+title: "ABC Conjecture: Exact Algebraic Reductions, Exponent-Excess Equivalences, and the Variable-Support Uniformity Gap"
+type: dataset
+authors:
+  - family-names: Chaudhari
+    given-names: Dhaval S.
+    affiliation: "PHYSMATICS Research Programme, Surat, Gujarat, India"
+doi: "10.5281/zenodo.25334261"
+url: "https://doi.org/10.5281/zenodo.25334261"
+preferred-citation:
+  type: unpublished
+  title: "ABC Conjecture: Exact Algebraic Reductions, Exponent-Excess Equivalences, and the Variable-Support Uniformity Gap"
+  authors:
+    - family-names: Chaudhari
+      given-names: Dhaval S.
+  year: 2026
+  doi: "10.5281/zenodo.25334261"
+  url: "https://doi.org/10.5281/zenodo.25334261"
