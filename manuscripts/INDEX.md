@@ -109,6 +109,10 @@ Continuum construction, gauge covariance, uniform normalized positive gap.
 
 ### Navier–Stokes Equations
 
+[**Revised preprint v2.0 (PDF)**](Navier_Stokes_v2.0.pdf) examines periodic shear, a three-dimensional initial time derivative and a Fourier-projection obstruction. Global regularity for general smooth data remains outside these results.
+
+The archived script passed 18 shear tests, a 16³ grid check and 63 projection cases within the recorded tolerances.
+
 Global nonlinear regularity or admissible singularity.
 
 <details>
@@ -153,6 +157,10 @@ befcd0a984a17e493755de482e8495f61124c07973ed076de674d21eefea9e4c
 </details>
 
 ### Poincaré Conjecture
+
+[**DAVS-MPS derivation companion v0.1 (PDF)**](Poincare_DAVS_MSC2020.pdf) accompanies manuscript v1.5. The sphere, cylinder and flat torus give identical vanishing temporal minors. The topological conclusion relies on established Ricci-flow surgery and extinction theorems.
+
+The archived script reproduced 9,900 zero minors across 660 time triples and passed 128 Gram checks using exact rational arithmetic.
 
 Alternative route to established theorem and general manifold, surgery, noncollapse and extinction.
 
