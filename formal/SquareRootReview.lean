@@ -2,7 +2,7 @@ import Mathlib
 
 namespace Physmatoscopeia
 
-def defect (k f : ℝ) : ℝ := f * (1-f) / (2*k+1)
+noncomputable def defect (k f : ℝ) : ℝ := f * (1-f) / (2*k+1)
 
 theorem discrepancy (k f : ℝ) (hk : 0 ≤ k) :
     f - ((k+f)^2-k^2)/(2*k+1) = defect k f := by
@@ -21,12 +21,13 @@ theorem bounds (k f : ℝ) (hk : 0 ≤ k) (hf : 0 ≤ f) (hf1 : f ≤ 1) :
   unfold defect
   constructor
   · exact div_nonneg (mul_nonneg hf (by linarith)) h.le
-  · rw [show 1/(4*(2*k+1)) = (1/4)/(2*k+1) by ring]
+  · rw [show 1/(4*(2*k+1)) = (1/4)/(2*k+1) by rw [mul_comm (4 : ℝ), div_mul_eq_div_div]; ring]
     apply (div_le_div_iff_of_pos_right h).2
     nlinarith [sq_nonneg (f-1/2)]
 
 theorem sharp (k : ℝ) : defect k (1/2) = 1/(4*(2*k+1)) := by
   unfold defect
+  rw [show (1/2 : ℝ) * (1-1/2) = 1/4 by norm_num, mul_comm (4 : ℝ), div_mul_eq_div_div]
   ring
 
 theorem anchors (k : ℝ) : defect k 0 = 0 ∧ defect k 1 = 0 := by
