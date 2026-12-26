@@ -40,6 +40,15 @@ The following entries connect the seven research tracks to the author's earlier 
 
 - [Multi-modal Entropy Difference (MED)](molecular-biophysmatics/MED.md) · Medical Version 1.3 · [10.5281/zenodo.24939312](https://doi.org/10.5281/zenodo.24939312)
 
+## ABC preprint collection
+
+The separately maintained [ABC Conjecture | Physmatoscopeia™ repository](https://github.com/dsc004/ABC-Conjecture-Physmatoscopeia) already displays the author's version-specific DOI links and downloadable preprint PDFs. These are research preprints, not claims of a completed solution or peer-review acceptance. Public resolver checks were unavailable on 26 December 2026; the links below reproduce the existing public ABC repository's citation information.
+
+| Preprint | DOI | Public PDF |
+|---|---|---|
+| ABC I, v1.0 | [10.5281/zenodo.25334261](https://doi.org/10.5281/zenodo.25334261) | [Read PDF](https://github.com/dsc004/ABC-Conjecture-Physmatoscopeia/blob/main/ABC_Conjecture_1.0.pdf) |
+| ABC II, v1.1 | [10.5281/zenodo.25361115](https://doi.org/10.5281/zenodo.25361115) | [Read PDF](https://github.com/dsc004/ABC-Conjecture-Physmatoscopeia/blob/main/ABC_II_v1.1.pdf) |
+
 ## External benchmark
 
 Clay Mathematics Institute, [The Millennium Prize Problems](https://www.claymath.org/millennium-problems/) and [official problem descriptions](https://www.claymath.org/resource/book-title-the-millennium-prize-problems/). Poincaré is an established theorem; the other proposed research routes require independent mathematical verification. This repository is not a Clay prize submission or an upstream Mathlib contribution.
