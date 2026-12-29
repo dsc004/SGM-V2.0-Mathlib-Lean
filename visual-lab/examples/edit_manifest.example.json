@@ -1,0 +1,21 @@
+{
+  "title": "39-second comic trailer",
+  "provenance": "Replace with source/generation notes; supplied footage is not assumed to be original animation.",
+  "segments": [
+    {
+      "source": "../assets/panel-01.png",
+      "duration": 4.5,
+      "kind": "image"
+    },
+    {
+      "source": "../assets/panel-02.png",
+      "duration": 4.5,
+      "kind": "image"
+    },
+    {
+      "source": "../assets/clip-01.mp4",
+      "duration": 5,
+      "kind": "video"
+    }
+  ]
+}
