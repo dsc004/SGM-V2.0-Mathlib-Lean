@@ -12,6 +12,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+      - name: Validate lemma database
+        run: python3 database/validate_lemma_db.py
       - name: Set up Lean and Mathlib cache
         uses: leanprover/lean-action@v1
         with:
