@@ -329,5 +329,30 @@
         }
       ]
     }
-  ]
+  ],
+  "framework": {
+    "name": "CUMS-GEN 4D",
+    "layer": "DIAGNOSTICS PATHOLOGY",
+    "role": "Continuous derivation-monitoring and proof-gap classification layer for the SGM lemma database.",
+    "operational_rule": "Record assumptions, transformations, dependencies, residuals, counterexamples, forward results and reverse-audit results at each derivation step. Preserve failed paths and superseded claims.",
+    "pathology_classes": [
+      "definition_or_notation_mismatch",
+      "domain_or_quantifier_mismatch",
+      "dimensional_or_type_inconsistency",
+      "unsupported_inference",
+      "circular_dependency",
+      "missing_convergence_or_limit_justification",
+      "missing_uniform_bound",
+      "positivity_or_nondegeneracy_gap",
+      "model_to_target_transfer_gap",
+      "finite_test_misrepresented_as_general_proof",
+      "numerical_or_discretization_artifact",
+      "provenance_or_reproducibility_gap"
+    ]
+  },
+  "attribution": {
+    "research_originator_and_scientific_lead": "Dr. Dhaval S. Chaudhari",
+    "ai_research_collaborator_and_formalization_assistant": "ChatGPT (GPT-6, OpenAI)",
+    "record_type": "Human-led research with AI assistance; attribution documents contributions and provenance, not proof status or human co-authorship."
+  }
 }
