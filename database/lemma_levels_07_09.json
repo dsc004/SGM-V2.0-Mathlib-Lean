@@ -1,0 +1,333 @@
+{
+  "database": "SGM V2.0 Lemma Database",
+  "version": "0.1.0",
+  "updated": "2026-12-30",
+  "principle": "Research-first; external libraries are comparison sources and do not overwrite SGM definitions or derivations.",
+  "records": [
+    {
+      "id": "RH.07",
+      "problem": "Riemann Hypothesis",
+      "level": 7,
+      "title": "Arithmetic continuation and transfer",
+      "claim": "For Re(s)>1, R_m(s)=sum_{q>=1} c_q(m)/q^s=sigma_{1-s}(m)/zeta(s). For m=1, c_q(1)=mu(q), giving R_1(s)=1/zeta(s), with meromorphic continuation. A zero of zeta of multiplicity k corresponds to a pole of order k of 1/zeta. Transfer into the SGM operator construction is a separate obligation.",
+      "status": "established_classical",
+      "assumptions": [
+        "Dirichlet-series identity initially holds for Re(s)>1.",
+        "Continuation is interpreted meromorphically.",
+        "Zero/pole order correspondence uses finite multiplicity."
+      ],
+      "definitions": [
+        "c_q(m): Ramanujan sum.",
+        "sigma_{1-s}(m): generalized divisor sum.",
+        "R_m(s): Ramanujan-sum Dirichlet series."
+      ],
+      "derivation": [
+        "State the classical Ramanujan identity in its convergence half-plane.",
+        "Specialize to m=1 using c_q(1)=mu(q).",
+        "Use the reciprocal zeta relation and meromorphic continuation.",
+        "Keep transfer into the SGM operator as a separate theorem."
+      ],
+      "evidence": [
+        {
+          "kind": "primary_manuscript",
+          "description": "RH.07 appears in Tesseract_Revised.tex and Tesseract_JIMS.tex; both separate classical arithmetic from operator transfer.",
+          "source": "ChatGPT Library: Tesseract_Revised.tex; Tesseract_JIMS.tex",
+          "verified": true
+        }
+      ],
+      "open_obligations": [
+        "Define the exact map from R_m(s) to the SGM operator construction.",
+        "Prove compatibility with the original mobility/operator definition.",
+        "Show multiplicity and pole order are preserved by the transfer."
+      ],
+      "falsification_tests": [
+        "Numerically compare small m and Re(s)>1 using independent Ramanujan-sum and divisor-sum implementations.",
+        "Compare partial sums for m=1 with 1/zeta(s), reporting truncation error.",
+        "Audit analytic continuation separately from finite numerical agreement."
+      ],
+      "dependencies": [
+        "RH.06"
+      ],
+      "external_comparison": [
+        "Classical Ramanujan-sum Dirichlet identity; not used as an SGM proof."
+      ],
+      "provenance": {
+        "source_type": "user_research_archive",
+        "source": "Tesseract_Revised.tex; Tesseract_JIMS.tex; Tesseract_Final.tex",
+        "version": "archived manuscript versions indexed 2026-11-29"
+      },
+      "history": [
+        {
+          "date": "2026-12-30",
+          "event": "Initial ingestion; classical identity separated from unproved SGM operator transfer."
+        }
+      ]
+    },
+    {
+      "id": "RH.08",
+      "problem": "Riemann Hypothesis",
+      "level": 8,
+      "title": "Infinite-limit functional",
+      "claim": "Define F(sigma,t)=lim_{Q->infinity} F_Q(H_{ell(t),Q}(sigma),M), and prove existence in a specified topology with partition, truncation, operator and mobility inputs made explicit.",
+      "status": "proposed_open",
+      "assumptions": [
+        "Finite-stage F_Q is well-defined on a common or explicitly varying domain.",
+        "Cell index ell(t) and partition are defined independently of RH.",
+        "H_{ell,Q}(sigma) and M have precise domains and codomains."
+      ],
+      "definitions": [
+        "F_Q: finite-stage functional.",
+        "H_{ell,Q}(sigma): finite Hermitian cell operator.",
+        "ell(t): cell containing ordinate t.",
+        "M: mobility object / operator input, construction to be specified."
+      ],
+      "derivation": [
+        "Fix spaces and topology before taking Q to infinity.",
+        "State the finite-stage functional and all Q-dependent inputs.",
+        "Prove a Cauchy, compactness or other valid convergence criterion.",
+        "Establish independence from admissible approximating sequences or partitions where required.",
+        "Define F and prove properties needed by RH.09."
+      ],
+      "evidence": [
+        {
+          "kind": "finite_structure",
+          "description": "Archived manuscripts derive a real skew-symmetric K from antisymmetric J_jk and show H=iK is Hermitian at finite Q.",
+          "source": "Tesseract_Revised.tex; Tesseract_JIMS.tex",
+          "verified": true
+        }
+      ],
+      "open_obligations": [
+        "Specify topology and norm/metric.",
+        "Prove convergence as Q tends to infinity.",
+        "Establish uniform estimates to pass limits through required operations.",
+        "Prove independence from arbitrary truncation choices.",
+        "Prove compatibility with the mobility definition."
+      ],
+      "falsification_tests": [
+        "Compare F_Q across increasing Q and multiple admissible partitions.",
+        "Search for non-Cauchy sequences or partition-dependent limits.",
+        "Test sigma and t including boundary and near-zero regimes.",
+        "Keep numerical convergence evidence distinct from proof."
+      ],
+      "dependencies": [
+        "RH.05",
+        "RH.06",
+        "RH.07"
+      ],
+      "external_comparison": [],
+      "provenance": {
+        "source_type": "user_research_archive",
+        "source": "Tesseract_Revised.tex; Tesseract_JIMS.tex; Tesseract_Final.tex",
+        "version": "archived manuscript versions indexed 2026-11-29"
+      },
+      "history": [
+        {
+          "date": "2026-12-30",
+          "event": "Initial ingestion; topology and convergence theorem explicitly left open."
+        }
+      ]
+    },
+    {
+      "id": "RH.09",
+      "problem": "Riemann Hypothesis",
+      "level": 9,
+      "title": "Rigidity factorization",
+      "claim": "With nu=sigma-1/2, the proposed factorization is F(sigma,t)=nu^2 W(sigma,t), with 0<W(sigma,t)<infinity on the stated domain. If factorization and positivity are proved, F=0 implies sigma=1/2. The identity (1/2+nu)(1/2-nu)=1/4-nu^2 does not itself establish the factorization or RH.",
+      "status": "proposed_open",
+      "assumptions": [
+        "The limiting functional F from RH.08 exists.",
+        "W is defined on the full stated domain, including the critical line.",
+        "Strict positivity and finiteness of W are proved, not inferred from finite samples.",
+        "Zero correspondence is established independently."
+      ],
+      "definitions": [
+        "nu=sigma-1/2.",
+        "W(sigma,t): proposed positive finite factor."
+      ],
+      "derivation": [
+        "Derive factorization from SGM construction without assuming sigma=1/2.",
+        "Prove W strictly positive and finite throughout the domain.",
+        "Prove factorization at all relevant points, including nu=0.",
+        "Combine with zero correspondence only after RH.08."
+      ],
+      "evidence": [
+        {
+          "kind": "algebraic_identity",
+          "description": "For C=1/2+nu and D=1/2-nu, CD=1/4-nu^2. Valid algebra, not the analytic factorization.",
+          "source": "Tesseract_Revised.tex; Tesseract_JIMS.tex",
+          "verified": true
+        },
+        {
+          "kind": "finite_diagnostic",
+          "description": "Finite Hermitian construction has H*=H for real sigma; this does not prove zero correspondence or global rigidity.",
+          "source": "Tesseract_Revised.tex; Tesseract_JIMS.tex",
+          "verified": true
+        }
+      ],
+      "open_obligations": [
+        "Prove global factorization F=nu^2 W.",
+        "Prove strict positivity and finiteness of W without circularly assuming RH.",
+        "Exclude off-critical-line zeros of F in the full domain.",
+        "Connect every nontrivial zeta zero to a zero of F by an independent theorem."
+      ],
+      "falsification_tests": [
+        "Search for sigma != 1/2 and t where F=0 or W is nonpositive/undefined.",
+        "Test factor residual F-nu^2 W over increasing Q, distinguishing finite tests from limit theorem.",
+        "Audit hidden singularities or normalization that forces positivity by definition."
+      ],
+      "dependencies": [
+        "RH.08"
+      ],
+      "external_comparison": [],
+      "provenance": {
+        "source_type": "user_research_archive",
+        "source": "Tesseract_Revised.tex; Tesseract_JIMS.tex; Tesseract_Final.tex",
+        "version": "archived manuscript versions indexed 2026-11-29"
+      },
+      "history": [
+        {
+          "date": "2026-12-30",
+          "event": "Initial ingestion; conditional algebra separated from unproved analytic factorization."
+        }
+      ]
+    },
+    {
+      "id": "NS-L07",
+      "problem": "Navier–Stokes",
+      "level": 7,
+      "title": "DAVS residual decomposition",
+      "claim": "Recovered NS registry identifies DAVS residual decomposition as Level 07. Exact statement, variables, norms and residual identity have not yet been ingested.",
+      "status": "source_incomplete",
+      "assumptions": [],
+      "definitions": [
+        "DAVS: dual-variable framework; exact NS-specific variables must be recovered."
+      ],
+      "derivation": [],
+      "evidence": [
+        {
+          "kind": "registry_summary",
+          "description": "Recovered NS lemma registry identifies NS-L07 as DAVS residual decomposition.",
+          "source": "Recovered NS-L01–NS-L09 registry summary, 2026-12-26",
+          "verified": true
+        }
+      ],
+      "open_obligations": [
+        "Ingest exact NS-L07 statement and derivation from primary source.",
+        "Record function spaces, boundary/initial conditions and residual definition.",
+        "Determine whether decomposition is identity, estimate or proposed representation."
+      ],
+      "falsification_tests": [
+        "Check dimensional consistency.",
+        "Test exact and manufactured smooth solutions.",
+        "Check for duplicated or omitted residual terms."
+      ],
+      "dependencies": [],
+      "external_comparison": [],
+      "provenance": {
+        "source_type": "conversation_registry_recovery",
+        "source": "Recovered NS-L01–NS-L09 registry summary",
+        "version": "2026-12-26"
+      },
+      "history": [
+        {
+          "date": "2026-12-30",
+          "event": "Registry entry created; primary-source ingestion remains required."
+        }
+      ]
+    },
+    {
+      "id": "NS-L08",
+      "problem": "Navier–Stokes",
+      "level": 8,
+      "title": "Uniform regularity bound",
+      "claim": "Recovered NS registry identifies a uniform regularity bound as Level 08. Exact norm, bound, time interval, viscosity dependence and quantifiers must be recovered before formalization.",
+      "status": "source_incomplete",
+      "assumptions": [],
+      "definitions": [],
+      "derivation": [],
+      "evidence": [
+        {
+          "kind": "registry_summary",
+          "description": "Recovered registry identifies NS-L08 as uniform regularity bound and marks it open.",
+          "source": "Recovered NS-L01–NS-L09 registry summary, 2026-12-26",
+          "verified": true
+        }
+      ],
+      "open_obligations": [
+        "Recover exact norm and bound from primary source.",
+        "State dependence on initial data, viscosity, domain and time.",
+        "Prove uniformity over the full claimed solution class.",
+        "Check compatibility with known continuation criteria."
+      ],
+      "falsification_tests": [
+        "Test scaling consistency under Navier–Stokes rescaling.",
+        "Test on smooth explicit/manufactured solutions.",
+        "Search for hidden dependence on cutoff, discretization or initial-data size."
+      ],
+      "dependencies": [
+        "NS-L07"
+      ],
+      "external_comparison": [],
+      "provenance": {
+        "source_type": "conversation_registry_recovery",
+        "source": "Recovered NS-L01–NS-L09 registry summary",
+        "version": "2026-12-26"
+      },
+      "history": [
+        {
+          "date": "2026-12-30",
+          "event": "Registry entry created; exact theorem and primary-source ingestion remain required."
+        }
+      ]
+    },
+    {
+      "id": "NS-L09",
+      "problem": "Navier–Stokes",
+      "level": 9,
+      "title": "Finite-time singularity exclusion",
+      "claim": "Recovered NS registry identifies finite-time singularity exclusion as Level 09. The unrestricted three-dimensional statement remains an open proof obligation; finite diagnostics or bounded simulations are not proofs of global regularity.",
+      "status": "source_incomplete",
+      "assumptions": [
+        "Intended setting is full 3D incompressible Navier–Stokes; exact domain and data class require primary-source confirmation."
+      ],
+      "definitions": [
+        "Finite-time singularity exclusion: prove the relevant solution cannot lose regularity at finite time in the claimed setting."
+      ],
+      "derivation": [],
+      "evidence": [
+        {
+          "kind": "registry_summary",
+          "description": "Recovered registry identifies NS-L09 as finite-time singularity exclusion and marks it open.",
+          "source": "Recovered NS-L01–NS-L09 registry summary, 2026-12-26",
+          "verified": true
+        }
+      ],
+      "open_obligations": [
+        "Recover precise theorem statement and solution class.",
+        "Prove NS-L08 bound in the exact norm required for continuation.",
+        "Establish continuation step excluding finite-time blow-up.",
+        "Cover arbitrary admissible 3D initial data, not only restricted/symmetric subclasses."
+      ],
+      "falsification_tests": [
+        "Audit constants for dependence on finite cutoff or unknown solution norms.",
+        "Check scaling and dimensional consistency.",
+        "Verify the claimed bound implies a known continuation criterion without circular reasoning."
+      ],
+      "dependencies": [
+        "NS-L08"
+      ],
+      "external_comparison": [],
+      "provenance": {
+        "source_type": "conversation_registry_recovery",
+        "source": "Recovered NS-L01–NS-L09 registry summary",
+        "version": "2026-12-26"
+      },
+      "history": [
+        {
+          "date": "2026-12-30",
+          "event": "Registry entry created; primary-source ingestion remains required."
+        }
+      ]
+    }
+  ]
+}
