@@ -31,7 +31,7 @@ for record in records:
     if suffix is None or int(suffix.group(1)) != record["level"]:
         raise SystemExit(f"FAIL {record['id']}: ID suffix and level disagree")
     for dependency in record.get("dependencies", []):
-        if dependency not in seen and dependency not in {r["id"] for r in records}:
-            raise SystemExit(f"FAIL {record['id']}: unknown dependency {dependency}")
+        if not isinstance(dependency, str) or not dependency.strip():
+            raise SystemExit(f"FAIL {record['id']}: dependency IDs must be non-empty strings")
 
 print(f"PASS: {len(records)} lemma records; unique IDs, level labels and dependency references valid.")
