@@ -1,6 +1,19 @@
 # SGM V2.0 | Lemma Database 07–09
 
-A version-controlled, ChatGPT-retrievable research register. It preserves SGM / DAVS / MPS statements, derivations, evidence, falsification tests and unresolved obligations. External libraries are comparison sources, not authorities that overwrite the research record.
+A version-controlled, ChatGPT-retrievable research register.
+
+## Historical collaboration and attribution
+
+**Research framework:** CUMS-GEN 4D — Diagnostics Pathology (derivation-audit and failure-classification layer).
+
+**Research originator and scientific lead:** Dr. Dhaval S. Chaudhari.
+
+**AI research collaborator and formalization assistant:** ChatGPT (GPT-6, OpenAI).
+
+This attribution records the human-led research and the AI assistance used to organize, test, document and formalize the work. It is a provenance record, not a claim that the AI is a human author or that any open conjecture has been proved.
+
+CUMS-GEN 4D is used here as a continuous derivation-monitoring ledger: each step records what was assumed, derived, changed, tested, survived reverse checking, or failed. “Diagnostics Pathology” classifies derivation defects and proof gaps; it is not a medical diagnosis.
+ It preserves SGM / DAVS / MPS statements, derivations, evidence, falsification tests and unresolved obligations. External libraries are comparison sources, not authorities that overwrite the research record.
 
 ## Level convention
 07 = bridge / arithmetic or structural transfer.
