@@ -1,0 +1,22 @@
+name: Lean and Mathlib verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Lean and Mathlib cache
+        uses: leanprover/lean-action@v1
+        with:
+          use-mathlib-cache: true
+      - name: Compile existing review bridge
+        run: lake env lean formal/ReviewBridge.lean
+      - name: Compile zeta factor definition
+        run: lake env lean formal/ZetaFactorIdentity.lean
