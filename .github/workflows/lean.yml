@@ -2,7 +2,7 @@ name: Lean and Mathlib verification
 
 on:
   push:
-    branches: [main]
+    branches: [main, "verify/**"]
   pull_request:
   workflow_dispatch:
 
@@ -18,6 +18,10 @@ jobs:
         uses: leanprover/lean-action@v1
         with:
           use-mathlib-cache: true
+      - name: Compile existing SGM core
+        run: lake env lean formal/SGM.lean
+      - name: Compile existing controls
+        run: lake env lean formal/Controls.lean
       - name: Compile existing review bridge
         run: lake env lean formal/ReviewBridge.lean
       - name: Compile zeta factor definition
