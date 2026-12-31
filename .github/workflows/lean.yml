@@ -2,7 +2,7 @@ name: Lean and Mathlib verification
 
 on:
   push:
-    branches: [main]
+    branches: [main, "verify/**"]
   pull_request:
   workflow_dispatch:
 
@@ -14,11 +14,25 @@ jobs:
         uses: actions/checkout@v4
       - name: Validate lemma database
         run: python3 database/validate_lemma_db.py
-      - name: Set up Lean and Mathlib cache
-        uses: leanprover/lean-action@v1
-        with:
-          use-mathlib-cache: true
+      - name: Install pinned Lean toolchain
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.19.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Resolve pinned Mathlib dependency
+        run: lake update
+        working-directory: formal
+      - name: Retrieve Mathlib cache
+        run: lake exe cache get
+        working-directory: formal
+      - name: Compile existing SGM core
+        run: lake env lean SGM.lean
+        working-directory: formal
+      - name: Compile existing controls
+        run: lake env lean Controls.lean
+        working-directory: formal
       - name: Compile existing review bridge
-        run: lake env lean formal/ReviewBridge.lean
+        run: lake env lean ReviewBridge.lean
+        working-directory: formal
       - name: Compile zeta factor definition
-        run: lake env lean formal/ZetaFactorIdentity.lean
+        run: lake env lean ZetaFactorIdentity.lean
+        working-directory: formal

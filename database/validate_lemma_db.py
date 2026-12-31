@@ -27,7 +27,7 @@ for record in records:
     seen.add(record["id"])
     if record["level"] not in (7, 8, 9):
         raise SystemExit(f"FAIL {record['id']}: level must be 7, 8 or 9")
-    suffix = re.search(r"(\\d+)$", record["id"])
+    suffix = re.search(r"(\d+)$", record["id"])
     if suffix is None or int(suffix.group(1)) != record["level"]:
         raise SystemExit(f"FAIL {record['id']}: ID suffix and level disagree")
     for dependency in record.get("dependencies", []):

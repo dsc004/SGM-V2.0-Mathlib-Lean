@@ -26,7 +26,7 @@ theorem hurwitzZeta_neg_nat_bernoulli
   simpa using HurwitzZeta.hurwitzZeta_neg_nat hk hx
 
 /-- Proposed right-hand side of the factor identity. -/
-def phiFactor (s : ℂ) : ℂ :=
+noncomputable def phiFactor (s : ℂ) : ℂ :=
   (Complex.exp (s * Real.log 2) - 2) *
   (Complex.exp (s * Real.log 3) - 1) *
   riemannZeta s
