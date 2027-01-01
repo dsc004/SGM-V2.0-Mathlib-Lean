@@ -1,0 +1,20 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"PHYSMATICS independent certification record",
+  "type":"object",
+  "required":["certificate_id","artifact","revision","structural_level","status","classes","diagnostics","claim_boundary"],
+  "properties":{
+    "certificate_id":{"type":"string","minLength":3},
+    "artifact":{"type":"string","minLength":1},
+    "revision":{"type":"string","minLength":1},
+    "structural_level":{"enum":["SGM-L0","SGM-L1","SGM-L2","SGM-L3","SGM-L4","SGM-L5"]},
+    "status":{"enum":["NOT_STARTED","IN_REVIEW","PASS","CONDITIONAL","FAIL","BLOCKED"]},
+    "classes":{"type":"array","items":{"type":"object","required":["class","status","evidence"],"properties":{"class":{"enum":["C0","C1","C2","C3","C4","C5"]},"status":{"enum":["PASS","CONDITIONAL","FAIL","BLOCKED","NOT_APPLICABLE","IN_REVIEW"]},"evidence":{"type":"array","items":{"type":"string"}},"reviewer_note":{"type":"string"}}}},
+    "diagnostics":{"type":"array","items":{"type":"object","required":["code","severity","status","obligation"],"properties":{"code":{"pattern":"^PHY-D(0[1-9]|1[0-2])$"},"severity":{"enum":["warning","error","critical"]},"status":{"enum":["OPEN","IN_PROGRESS","CLOSED","NOT_APPLICABLE"]},"obligation":{"type":"string"},"evidence":{"type":"array","items":{"type":"string"}}}}},
+    "dependencies":{"type":"array","items":{"type":"string"}},
+    "assumptions":{"type":"array","items":{"type":"string"}},
+    "claim_boundary":{"type":"string"},
+    "supersedes":{"type":["string","null"]}
+  },
+  "additionalProperties":false
+}
