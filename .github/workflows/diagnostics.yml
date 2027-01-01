@@ -1,0 +1,26 @@
+name: PHYSMATICS independent diagnostics
+
+on:
+  push:
+    branches:
+      - diagnostics/lemma-levels-2027-01-01
+      - research/lemma-completion-2027-01-01
+  pull_request:
+    branches:
+      - research/lemma-completion-2027-01-01
+  workflow_dispatch:
+
+jobs:
+  diagnostics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Validate diagnostic registry and lemma database
+        run: python3 scripts/validate_diagnostics.py
+      - name: Install pinned Lean core
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.19.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile independent diagnostic taxonomy
+        run: lean formal/DiagnosticTaxonomy.lean
