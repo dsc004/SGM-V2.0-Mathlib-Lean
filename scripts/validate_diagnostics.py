@@ -20,7 +20,7 @@ expected = {
 codes = registry["diagnostic_codes"]
 assert len(codes) == 12 and {x["class"] for x in codes} == expected, "diagnostic code set mismatch"
 assert len({x["code"] for x in codes}) == 12, "duplicate diagnostic code"
-assert all(re.fullmatch(r"PHY-D\\d{2}", x["code"]) for x in codes), "malformed code identifier"
+assert all(re.fullmatch(r"PHY-D\d{2}", x["code"]) for x in codes), "malformed code identifier"
 assert all(x["severity"] in {"warning", "error", "critical"} for x in codes), "unknown severity"
 
 records = lemma_db["records"]
