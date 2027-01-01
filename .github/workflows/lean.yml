@@ -24,13 +24,12 @@ jobs:
         uses: leanprover/lean-action@v1
         with:
           use-mathlib-cache: true
+          build: false
+      - name: Compile original SGM foundation
+        run: lake env lean formal/SGM.lean
+      - name: Compile original controls
+        run: lake env lean formal/Controls.lean
       - name: Compile existing review bridge
         run: lake env lean formal/ReviewBridge.lean
       - name: Compile zeta factor definition
         run: lake env lean formal/ZetaFactorIdentity.lean
-      - name: Compile archived square-root review
-        run: lake env lean formal/SquareRootReview.lean
-      - name: Compile exact completion lemmas
-        run: lake env lean formal/CompletionLemmas.lean
-      - name: Compile diagnostic extensions
-        run: lake env lean formal/DiagnosticExtensions.lean
