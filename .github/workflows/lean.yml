@@ -22,3 +22,9 @@ jobs:
         run: lake env lean formal/ReviewBridge.lean
       - name: Compile zeta factor definition
         run: lake env lean formal/ZetaFactorIdentity.lean
+      - name: Compile archived square-root review
+        run: lake env lean formal/SquareRootReview.lean
+      - name: Compile exact completion lemmas
+        run: lake env lean formal/CompletionLemmas.lean
+      - name: Compile diagnostic extensions
+        run: lake env lean formal/DiagnosticExtensions.lean
