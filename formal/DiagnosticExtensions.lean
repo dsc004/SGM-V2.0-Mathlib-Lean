@@ -2,6 +2,8 @@ import Mathlib
 
 namespace Physmatoscopeia
 
+noncomputable def defect (k f : ℝ) : ℝ := f * (1 - f) / (2 * k + 1)
+
 /-- Centered form of the anchor defect. This identity exposes the
     reflection symmetry and the unique continuous maximum. -/
 theorem defect_centered_identity (k f : ℝ) (hk : 0 ≤ k) :
