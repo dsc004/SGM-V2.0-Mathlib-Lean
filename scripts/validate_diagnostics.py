@@ -60,4 +60,24 @@ assert "Mathlib" in policy["mathlib_boundary"] and "continue" in policy["mathlib
 print(f"PASS: {len(codes)} diagnostic codes, L07-L09 taxonomy, {len(records)} lemma records and assignments.")
 print(f"PASS: dependency syntax valid; {len(external_dependencies)} references remain external to this partial registry.")
 print("PASS: finite, conditional, Lean-verified, and unresolved-conjecture evidence remain distinct.")
+
+sgm_certs = json.loads((ROOT / "database/certifications/sgm-level-certifications.json").read_text(encoding="utf-8"))
+bsd_certs = json.loads((ROOT / "database/certifications/bsd-paper-certifications.json").read_text(encoding="utf-8"))
+schema = json.loads((ROOT / "database/certification_schema.json").read_text(encoding="utf-8"))
+assert len(sgm_certs["certifications"]) == 6, "expected separate SGM-L0 through SGM-L5 certificates"
+assert {x["structural_level"] for x in sgm_certs["certifications"]} == {f"SGM-L{i}" for i in range(6)}
+assert len(bsd_certs["certifications"]) == 2, "expected separate JRMS and RSOS BSD certificates"
+assert {x["target"] for x in bsd_certs["certifications"]} == {"Journal of the Ramanujan Mathematical Society (JRMS)", "Royal Society Open Science (RSOS)"}
+assert schema["title"] == "PHYSMATICS independent certification record"
+for cert in sgm_certs["certifications"] + bsd_certs["certifications"]:
+    assert cert["status"] != "PASS", "initial certification records must not claim blanket PASS"
+    assert cert["classes"], f"{cert['certificate_id']}: missing certificate classes"
+    for cls in cert["classes"]:
+        assert cls["class"] in {"C0","C1","C2","C3","C4","C5"}
+        assert cls["status"] in {"PASS","CONDITIONAL","FAIL","BLOCKED","NOT_APPLICABLE","IN_REVIEW"}
+    for diag in cert["diagnostics"]:
+        assert diag["code"] in code_ids, f"{cert['certificate_id']}: unknown diagnostic code"
+        assert diag["status"] in {"OPEN","IN_PROGRESS","CLOSED","NOT_APPLICABLE"}
+print(f"PASS: {len(sgm_certs['certifications'])} separate SGM-level certificates and {len(bsd_certs['certifications'])} paper certificates.")
+print("PASS: all certification statuses preserve conditional/open obligations; no blanket PASS claim.")
 print("PASS: validator uses Python standard library only; independent of Mathlib.")
