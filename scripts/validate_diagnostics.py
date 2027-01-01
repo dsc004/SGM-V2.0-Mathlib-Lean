@@ -39,11 +39,25 @@ for record in records:
         if dep not in ids:
             external_dependencies.append((record["id"], dep))
 
+
+mapping = json.loads((ROOT / "database/lemma_diagnostic_map.json").read_text(encoding="utf-8"))
+code_ids = {x["code"] for x in codes}
+assignments = mapping["assignments"]
+assert len(assignments) == len(records), "every current lemma record must have exactly one diagnostic assignment"
+assigned_ids = [x["lemma_id"] for x in assignments]
+assert len(set(assigned_ids)) == len(assigned_ids), "duplicate lemma diagnostic assignment"
+assert set(assigned_ids) == ids, "diagnostic assignments must cover exactly the current lemma records"
+for item in assignments:
+    assert item["level"] in (7, 8, 9), f"{item['lemma_id']}: invalid mapped level"
+    assert item["level"] == next(x["level"] for x in records if x["id"] == item["lemma_id"]), f"{item['lemma_id']}: level mismatch"
+    assert item["codes"], f"{item['lemma_id']}: at least one diagnostic code required"
+    assert set(item["codes"]) <= code_ids, f"{item['lemma_id']}: unknown diagnostic code"
+
 policy = registry["promotion_policy"]
 assert "successful Lean compile" in policy["finite_verified_to_lean_verified"]
 assert "Mathlib" in policy["mathlib_boundary"] and "continue" in policy["mathlib_boundary"]
 
-print(f"PASS: {len(codes)} diagnostic codes, L07-L09 taxonomy, {len(records)} lemma records.")
+print(f"PASS: {len(codes)} diagnostic codes, L07-L09 taxonomy, {len(records)} lemma records and assignments.")
 print(f"PASS: dependency syntax valid; {len(external_dependencies)} references remain external to this partial registry.")
 print("PASS: finite, conditional, Lean-verified, and unresolved-conjecture evidence remain distinct.")
 print("PASS: validator uses Python standard library only; independent of Mathlib.")
