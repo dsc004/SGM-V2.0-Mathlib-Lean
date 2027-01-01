@@ -1,5 +1,5 @@
-import Formal.ReviewBridge
-import Formal.ZetaFactorIdentity
-import Formal.SquareRootReview
-import Formal.CompletionLemmas
-import Formal.DiagnosticExtensions
+import formal.ReviewBridge
+import formal.ZetaFactorIdentity
+import formal.SquareRootReview
+import formal.CompletionLemmas
+import formal.DiagnosticExtensions
