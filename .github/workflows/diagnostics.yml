@@ -14,9 +14,21 @@ jobs:
   diagnostics:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Check out repository with history
         uses: actions/checkout@v4
-      - name: Validate diagnostic registry and lemma database
+        with:
+          fetch-depth: 0
+      - name: Enforce diagnostics-only change boundary
+        shell: bash
+        run: |
+          git fetch origin research/lemma-completion-2027-01-01
+          changed="$(git diff --name-only origin/research/lemma-completion-2027-01-01...HEAD)"
+          echo "$changed"
+          if echo "$changed" | grep -E '^(Mathlib/|Mathlib\.lean$|lake-manifest\.json$|lean-toolchain$|formal/(SGM|Controls|ReviewBridge|ZetaFactorIdentity|SquareRootReview|CompletionLemmas)\.lean$)'; then
+            echo "Protected Mathlib/foundation path changed; diagnostics workflow refuses certification."
+            exit 1
+          fi
+      - name: Validate diagnostic registry and certification ledgers
         run: python3 scripts/validate_diagnostics.py
       - name: Install pinned Lean core
         run: |
