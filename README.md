@@ -14,7 +14,7 @@ Dr. Dhaval S. Chaudhari, M.B.B.S., M.D. (Medicine) · Independent Researcher
 
 **Candidate proof routes · Research preprints · Independent verification**
 
-**PREPRINT - NOT PEER-REVIEWED - FOR INDEPENDENT VERIFICATION ONLY**
+**PREPRINT - VERIFICATION BY PEER REVIEW PENDING - FOR INDEPENDENT VERIFICATION ONLY**
 
 The author expresses confidence in the proposed DAVS-MPS proof pathways. The mathematical record distinguishes established lemmas, reproducible diagnostics and the remaining formal verification targets.
 
@@ -110,7 +110,7 @@ A Multidisciplinary Approach to Innovative Medicine, Physics, Mathematics and Th
 PHYSMATICS | Research and Development Division | TESSERACT DEV MODEL GEN-4D PROJECT | THE LAWS OF REALITY
 Surat, Gujarat, India – 395010
 
-**PREPRINT - NOT PEER-REVIEWED - FOR INDEPENDENT VERIFICATION ONLY**
+**PREPRINT - VERIFICATION BY PEER REVIEW PENDING - FOR INDEPENDENT VERIFICATION ONLY**
 
 [Physmatoscopeia · Seven-question derivation register](physmatics/DERIVATIONS.md) · [RRDF priority register](physmatics/DERIVATIONS.md#rrdf-priority-register)
 
