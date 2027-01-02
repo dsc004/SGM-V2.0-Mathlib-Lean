@@ -1,0 +1,33 @@
+{
+  "registry": "PHYSMATICS CUMS-GEN 4D Diagnostic Code Registry",
+  "version": "1.0.0",
+  "updated": "2027-01-01",
+  "scope": "Research-side diagnostics for SGM lemma records. This registry is independent of Mathlib and does not alter or patch Mathlib.",
+  "levels": {
+    "07": "Local/source-level statement, identity, definition, or classical component requiring exact hypotheses and provenance.",
+    "08": "Intermediate bridge, limiting construction, uniform estimate, or transfer requiring explicit domains and convergence/control evidence.",
+    "09": "Target-level closure obligation, global implication, or conjecture-level conclusion. An L09 label is not evidence that the target theorem is proved."
+  },
+  "evidence_statuses": ["established_classical","source_derived_identity","conditional_lemma","finite_verified","lean_verified","unresolved_conjecture","source_incomplete","refuted"],
+  "promotion_policy": {
+    "finite_verified_to_lean_verified": "Forbidden without a successful Lean compile of the exact source revision and an inspected axiom report.",
+    "conditional_lemma_to_unconditional": "Forbidden unless every assumption is discharged by separately verified results.",
+    "source_derived_identity_to_lean_verified": "Requires a formal statement preserving the source definitions, domains, quantifiers, and hypotheses.",
+    "unresolved_conjecture": "Must remain unresolved until a complete proof is independently checked; numerical evidence cannot promote it.",
+    "mathlib_boundary": "No Mathlib source, dependency, or foundation modification is permitted in this diagnostics task. If Mathlib is unavailable or corrupted, record the failure and continue the independent diagnostics path."
+  },
+  "diagnostic_codes": [
+    {"code":"PHY-D01","class":"definition_or_notation_mismatch","severity":"error","description":"Definitions, symbols, normalizations, or conventions differ between source, formal statement, and implementation."},
+    {"code":"PHY-D02","class":"domain_or_quantifier_mismatch","severity":"error","description":"A domain, side condition, quantifier, boundary case, or solution class is missing or changed."},
+    {"code":"PHY-D03","class":"dimensional_or_type_inconsistency","severity":"error","description":"Units, dimensions, types, coercions, or codomains are incompatible."},
+    {"code":"PHY-D04","class":"unsupported_inference","severity":"error","description":"A conclusion does not follow from the stated premises or a required intermediate lemma is absent."},
+    {"code":"PHY-D05","class":"circular_dependency","severity":"critical","description":"A result is used to establish itself, or a target conjecture is assumed in a dependency."},
+    {"code":"PHY-D06","class":"missing_convergence_or_limit_justification","severity":"error","description":"A limit, interchange, continuation, or infinite-stage construction lacks a valid convergence argument."},
+    {"code":"PHY-D07","class":"missing_uniform_bound","severity":"error","description":"A bound is pointwise or finite-stage only where uniform control is required."},
+    {"code":"PHY-D08","class":"positivity_or_nondegeneracy_gap","severity":"error","description":"Positivity, invertibility, nonzero denominator, coercivity, or nondegeneracy is assumed but not established."},
+    {"code":"PHY-D09","class":"model_to_target_transfer_gap","severity":"critical","description":"A model-level result has not been connected to the stated target theorem or physical claim."},
+    {"code":"PHY-D10","class":"finite_test_misrepresented_as_general_proof","severity":"critical","description":"Finite computation, simulation, or bounded verification is presented as a universal theorem."},
+    {"code":"PHY-D11","class":"numerical_or_discretization_artifact","severity":"warning","description":"A numerical result may depend on precision, truncation, mesh, cutoff, rounding, or discretization."},
+    {"code":"PHY-D12","class":"provenance_or_reproducibility_gap","severity":"error","description":"The source, version, exact command, environment, commit, or reproducibility evidence is missing."}
+  ]
+}

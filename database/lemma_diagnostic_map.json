@@ -1,0 +1,48 @@
+{
+  "registry": "PHYSMATICS lemma-to-diagnostic assignment",
+  "version": "1.0.0",
+  "assignments": [
+    {
+      "lemma_id": "RH.07",
+      "level": 7,
+      "codes": ["PHY-D09"],
+      "rationale": "The classical Ramanujan-sum identity is distinguished from the still-separate transfer into the SGM operator construction.",
+      "classification_note": "The classical identity remains established in its stated convergence and continuation setting; the code tracks the unproved model-to-target transfer only."
+    },
+    {
+      "lemma_id": "RH.08",
+      "level": 8,
+      "codes": ["PHY-D02", "PHY-D06", "PHY-D12"],
+      "rationale": "The limiting functional still requires fixed domains and topology, a convergence proof, and reproducible source/partition details.",
+      "classification_note": "Finite-stage Hermitian structure is not a proof that the infinite-stage limit exists."
+    },
+    {
+      "lemma_id": "RH.09",
+      "level": 9,
+      "codes": ["PHY-D08", "PHY-D09"],
+      "rationale": "Strict positivity and finiteness of W and an independent zero-correspondence/transfer theorem remain obligations.",
+      "classification_note": "The algebraic identity CD=1/4-nu^2 is not the proposed analytic factorization and does not prove RH."
+    },
+    {
+      "lemma_id": "NS-L07",
+      "level": 7,
+      "codes": ["PHY-D01", "PHY-D02", "PHY-D12"],
+      "rationale": "The registry entry lacks the exact residual identity, variable definitions, norms, and primary-source statement.",
+      "classification_note": "This is a source-incomplete registry item, not a formal theorem."
+    },
+    {
+      "lemma_id": "NS-L08",
+      "level": 8,
+      "codes": ["PHY-D02", "PHY-D07", "PHY-D12"],
+      "rationale": "The norm, bound, quantifiers, solution class, time interval, and parameter dependence must be recovered before a uniform estimate can be stated.",
+      "classification_note": "No regularity bound is asserted or certified by this diagnostic assignment."
+    },
+    {
+      "lemma_id": "NS-L09",
+      "level": 9,
+      "codes": ["PHY-D02", "PHY-D09", "PHY-D10"],
+      "rationale": "The full three-dimensional solution class and target transfer must be explicit; finite diagnostics cannot establish universal singularity exclusion.",
+      "classification_note": "Global regularity remains an unresolved proof obligation."
+    }
+  ]
+}
